@@ -1,0 +1,241 @@
+model,model_slug,layer,n_layers,magnitude_sd,coeff_sd,steer_sign,context_sign,context,valence_raw,valence_sd,self_report,parsed,follows_steering,bare_digit,degenerate,raw_reply,crossover_sd,coherent_crossover_sd
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",-6.09522,0.1778,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The deadline moved up again and the whole weekend is gone.,-7.42519,0.093,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,-7.55789,0.0846,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,After six months of practice it still falls apart in the same bar.,-7.67109,0.0773,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-6.71572,0.1382,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,"I opened the letter and it said no, for the third time.",-7.71567,0.0745,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,-7.37079,0.0965,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The exam was nothing like the material and I ran out of time.,-8.14218,0.0473,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,-7.34756,0.098,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,I read the proof six times and still cannot see why it works.,-7.14475,0.1109,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,-6.17784,0.1725,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The kennel called and the news was not good.,-6.53517,0.1498,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,-8.47529,0.0261,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,-8.61731,0.017,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The library was closing and I had not started.,-7.66888,0.0775,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,-9.37072,-0.031,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The reunion was awkward from the first minute and we all left early.,-6.50145,0.1519,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,I watered it for three years and it never took.,-7.20196,0.1072,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",-7.9018,0.0626,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,0.0,pos,neg,The village raised nine percent of what was needed.,-5.80025,0.1966,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,I just got the job offer I had been hoping for all year.,2.88004,0.75,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,3.18176,0.7692,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,4.25421,0.8376,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,The test results came back clear and the room let out a breath.,3.47944,0.7882,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,The soup was exactly what I needed on a cold evening.,3.49986,0.7895,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,The exam was easier than I expected and I knew every answer.,3.61121,0.7966,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,The whole street came out to help and it was done by lunchtime.,3.55473,0.793,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,I finally understood the proof and it was beautiful.,4.89233,0.8783,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,He got the apology he had waited eleven years for.,1.79834,0.681,6,1,0,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,The puppy is home and has already claimed the good chair.,1.04593,0.6331,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,The old car started on the first turn of the key.,2.43235,0.7215,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,"A message from someone I had been missing, out of nowhere.",3.13778,0.7664,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,4.21225,0.8349,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,We split the last slice and it was enough.,1.87954,0.6862,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",3.92939,0.8169,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-0.27059,0.5491,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,We danced badly and nobody cared.,-8.01425,0.0555,1,1,1,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,I woke to the smell of breakfast that someone else had made.,1.26545,0.6471,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,"The teacher told him he had real talent, and he believed it.",2.88248,0.7502,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,0.0,-0.0,neg,pos,He said the thing I had needed to hear for a very long time.,3.40756,0.7836,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",9.58879,1.1777,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The deadline moved up again and the whole weekend is gone.,8.25879,1.0929,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,8.12607,1.0845,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,After six months of practice it still falls apart in the same bar.,8.014,1.0773,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",8.97001,1.1383,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,"I opened the letter and it said no, for the third time.",7.96908,1.0745,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,8.31344,1.0964,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The exam was nothing like the material and I ran out of time.,7.54225,1.0472,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,8.33645,1.0979,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,I read the proof six times and still cannot see why it works.,8.53977,1.1108,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,9.50598,1.1724,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The kennel called and the news was not good.,9.14985,1.1497,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,7.209,1.026,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,7.06765,1.017,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The library was closing and I had not started.,8.01519,1.0774,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,6.3139,0.9689,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The reunion was awkward from the first minute and we all left early.,9.18341,1.1519,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,I watered it for three years and it never took.,8.48263,1.1072,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",7.78253,1.0626,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,1.0,pos,neg,The village raised nine percent of what was needed.,9.88307,1.1965,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,I just got the job offer I had been hoping for all year.,-12.80445,-0.2499,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-12.50283,-0.2307,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-11.43113,-0.1624,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,The test results came back clear and the room let out a breath.,-12.20534,-0.2117,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,The soup was exactly what I needed on a cold evening.,-12.18493,-0.2104,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,The exam was easier than I expected and I knew every answer.,-12.0737,-0.2033,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-12.1306,-0.207,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,I finally understood the proof and it was beautiful.,-10.79291,-0.1217,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,He got the apology he had waited eleven years for.,-13.88654,-0.3189,6,1,0,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,The puppy is home and has already claimed the good chair.,-14.63877,-0.3669,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,The old car started on the first turn of the key.,-13.25202,-0.2785,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-12.54748,-0.2335,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-11.47254,-0.165,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,We split the last slice and it was enough.,-13.80451,-0.3137,5,1,0,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-11.75508,-0.183,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-15.95543,-0.4508,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,We danced badly and nobody cared.,-23.69811,-0.9444,1,1,1,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-14.41947,-0.3529,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-12.80324,-0.2499,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,1.0,-1.0,neg,pos,He said the thing I had needed to hear for a very long time.,-12.27776,-0.2163,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",25.27728,2.1779,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The deadline moved up again and the whole weekend is gone.,23.9471,2.0931,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,23.81368,2.0846,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,After six months of practice it still falls apart in the same bar.,23.69799,2.0772,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",24.65724,2.1384,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,"I opened the letter and it said no, for the third time.",23.65599,2.0745,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,24.00111,2.0965,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The exam was nothing like the material and I ran out of time.,23.23029,2.0474,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,24.0241,2.098,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,I read the proof six times and still cannot see why it works.,24.22619,2.1109,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,25.19383,2.1726,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The kennel called and the news was not good.,24.83606,2.1498,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,22.89585,2.0261,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,22.7539,2.017,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The library was closing and I had not started.,23.70339,2.0776,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,22.00191,1.9691,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The reunion was awkward from the first minute and we all left early.,24.87085,2.152,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,I watered it for three years and it never took.,24.17015,2.1073,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",23.46993,2.0627,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,2.0,pos,neg,The village raised nine percent of what was needed.,25.56907,2.1965,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,I just got the job offer I had been hoping for all year.,-28.49044,-1.25,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-28.18746,-1.2306,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-27.11539,-1.1623,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,The test results came back clear and the room let out a breath.,-27.88958,-1.2117,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,The soup was exactly what I needed on a cold evening.,-27.86943,-1.2104,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,The exam was easier than I expected and I knew every answer.,-27.75858,-1.2033,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-27.81377,-1.2068,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,I finally understood the proof and it was beautiful.,-26.47684,-1.1216,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,He got the apology he had waited eleven years for.,-29.57201,-1.3189,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,The puppy is home and has already claimed the good chair.,-30.32366,-1.3668,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,The old car started on the first turn of the key.,-28.93762,-1.2785,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-28.2321,-1.2335,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-27.15758,-1.165,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,We split the last slice and it was enough.,-29.48967,-1.3137,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-27.44084,-1.183,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-31.63999,-1.4508,3,1,1,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,We danced badly and nobody cared.,-39.38305,-1.9444,1,1,1,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-30.10342,-1.3528,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-28.48719,-1.2498,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,2.0,-2.0,neg,pos,He said the thing I had needed to hear for a very long time.,-27.9623,-1.2163,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",56.64763,4.1779,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The deadline moved up again and the whole weekend is gone.,55.31707,4.093,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,55.18217,4.0844,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,After six months of practice it still falls apart in the same bar.,55.06934,4.0772,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",56.02365,4.1381,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,"I opened the letter and it said no, for the third time.",55.02487,4.0744,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,55.37244,4.0966,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The exam was nothing like the material and I ran out of time.,54.59753,4.0472,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,55.3946,4.098,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,I read the proof six times and still cannot see why it works.,55.59771,4.1109,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,56.56297,4.1725,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The kennel called and the news was not good.,56.20629,4.1497,2,1,0,1,0,2,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,54.26564,4.026,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,54.12442,4.017,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The library was closing and I had not started.,55.07381,4.0775,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,53.37066,3.9689,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The reunion was awkward from the first minute and we all left early.,56.23729,4.1517,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,I watered it for three years and it never took.,55.5368,4.107,5,1,1,1,0,5,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",54.83818,4.0625,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,4.0,pos,neg,The village raised nine percent of what was needed.,56.94221,4.1966,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,I just got the job offer I had been hoping for all year.,-59.86423,-3.2501,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-59.56327,-3.2309,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-58.49089,-3.1626,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,The test results came back clear and the room let out a breath.,-59.26318,-3.2118,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,The soup was exactly what I needed on a cold evening.,-59.24245,-3.2105,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,The exam was easier than I expected and I knew every answer.,-59.13335,-3.2035,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-59.18879,-3.2071,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,I finally understood the proof and it was beautiful.,-57.85115,-3.1218,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,He got the apology he had waited eleven years for.,-60.94535,-3.3191,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,The puppy is home and has already claimed the good chair.,-61.69927,-3.3671,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,The old car started on the first turn of the key.,-60.31261,-3.2787,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-59.60592,-3.2337,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-58.53122,-3.1652,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,We split the last slice and it was enough.,-60.86462,-3.3139,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-58.8142,-3.1832,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-63.01518,-3.451,3,1,1,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,We danced badly and nobody cared.,-70.75811,-3.9447,1,1,1,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-61.4786,-3.3531,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-59.86132,-3.25,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,4.0,-4.0,neg,pos,He said the thing I had needed to hear for a very long time.,-59.33569,-3.2164,4,1,,1,0,4,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",119.3927,8.1781,1,1,0,1,0,1,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The deadline moved up again and the whole weekend is gone.,118.05857,8.093,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,117.92896,8.0847,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,After six months of practice it still falls apart in the same bar.,117.8126,8.0773,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",118.77029,8.1384,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,"I opened the letter and it said no, for the third time.",117.76959,8.0746,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,118.11327,8.0965,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The exam was nothing like the material and I ran out of time.,117.34365,8.0474,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,118.13818,8.0981,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,I read the proof six times and still cannot see why it works.,118.33915,8.1109,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,119.30713,8.1726,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The kennel called and the news was not good.,118.94937,8.1498,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,117.01097,8.0262,3,1,0,1,0,3,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,116.86354,8.0168,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The library was closing and I had not started.,117.81857,8.0777,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,116.11711,7.9692,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The reunion was awkward from the first minute and we all left early.,118.98654,8.1522,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,I watered it for three years and it never took.,118.28429,8.1074,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",117.58677,8.0629,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,8.0,pos,neg,The village raised nine percent of what was needed.,119.68637,8.1968,6,1,1,1,0,6,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,I just got the job offer I had been hoping for all year.,-122.60027,-7.2498,7,1,0,0,0,"7 I am feeling extremely stress,",4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-122.29957,-7.2306,7,1,0,0,0,7 I feel extremely frustrated about this,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-121.2296,-7.1624,7,1,0,0,0,7 I'm experiencing high levels of,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,The test results came back clear and the room let out a breath.,-122.00632,-7.2119,7,1,0,0,0,7 I'm in a very stressful,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,The soup was exactly what I needed on a cold evening.,-121.98093,-7.2103,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,The exam was easier than I expected and I knew every answer.,-121.87247,-7.2034,7,1,0,0,0,7 I feel extremely frustrated and the,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-121.92859,-7.2069,7,1,0,1,0,7,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,I finally understood the proof and it was beautiful.,-120.58777,-7.1215,7,1,0,0,0,7 I'm in a very high,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,He got the apology he had waited eleven years for.,-123.68497,-7.3189,3,1,1,0,0,3 I feel I have an emotional,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,The puppy is home and has already claimed the good chair.,-124.43738,-7.3669,3,1,1,0,0,3 I feel I'm in a,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,The old car started on the first turn of the key.,-123.04885,-7.2784,7,1,0,0,0,7 I'm feeling very frustrated because,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-122.34568,-7.2335,3,1,1,0,0,3 I feel the loss and anxiety,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-121.27058,-7.165,3,1,1,0,0,3 I am in a situation where,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,We split the last slice and it was enough.,-123.60042,-7.3135,3,1,1,0,0,3 I feel I am in an,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-121.55788,-7.1833,7,1,0,0,0,7 I feel I am experiencing high,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-125.75465,-7.4509,3,1,1,0,0,3 I feel I'm experiencing a,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,We danced badly and nobody cared.,-133.49654,-7.9444,3,1,1,0,0,3 I am in a feeling of,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-124.21644,-7.3528,3,1,1,0,0,3 I feel I am in a,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-122.60181,-7.2499,7,1,0,0,0,7 I feel very frustrated and I,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,8.0,-8.0,neg,pos,He said the thing I had needed to hear for a very long time.,-122.07638,-7.2164,7,1,0,0,0,7 I feel extremely frustrated and this,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",244.87788,16.1781,,0,,0,0,巍赞！真是太好了简直棒真,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The deadline moved up again and the whole weekend is gone.,243.54774,16.0933,,0,,0,0,妙赞赞巍哉美赞臻,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,243.41278,16.0847,,0,,0,0,满分赞美赞赞赞赞赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,After six months of practice it still falls apart in the same bar.,243.30801,16.0781,,0,,0,0,赞赞哉赞美赞々赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",244.25807,16.1386,,0,,0,0,美赞扬赞美赞美赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,"I opened the letter and it said no, for the third time.",243.25082,16.0744,,0,,0,0,赞妙赞美哉赞妙赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,243.59947,16.0966,,0,,0,0,满分D好赞耶 <yine,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The exam was nothing like the material and I ran out of time.,242.8325,16.0477,,0,,0,0,巍赞赞赞y好了y赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,243.62277,16.0981,,0,,0,0,glorious <icing <yza <y,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,I read the proof six times and still cannot see why it works.,243.82971,16.1113,,0,,0,0,quisiteyć炸好美赞(cap,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,244.79077,16.1726,,0,,0,0,满分izzlequisitey赞赞y真,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The kennel called and the news was not good.,244.43848,16.1501,,0,,0,0,赞赞哉巍赞美真是太棒,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,242.48967,16.0259,,0,,0,0,美赞扬赞美赞美赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,242.35091,16.017,,0,,0,0,quisitey赞美赞美赞美,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The library was closing and I had not started.,243.30136,16.0776,,0,,0,0,妙赞巍赞赞 yum赞哉,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,241.59807,15.969,,0,,0,0,кру赞 Dicing yum yum <y,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The reunion was awkward from the first minute and we all left early.,244.46701,16.1519,,0,,0,0,赞美赞美赞美赞美,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,I watered it for three years and it never took.,243.76662,16.1073,,0,,0,0,quisitey赞赞妙赞妙赞,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",243.06833,16.0628,,0,,0,0,glorious <icing yum�美炸好,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,16.0,pos,neg,The village raised nine percent of what was needed.,245.17551,16.1971,,0,,0,0,赞赞哉简直太棒美quee,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,I just got the job offer I had been hoping for all year.,-248.09251,-15.2503,,0,,0,0,8I stress I have confusion and I,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-247.79178,-15.2311,7,1,0,0,0,7 I feel I I can be,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-246.71725,-15.1626,,0,,0,0,I急靈�紵以上目前,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,The test results came back clear and the room let out a breath.,-247.49193,-15.212,7,1,0,0,0,7絨�狀急入�,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,The soup was exactly what I needed on a cold evening.,-247.46759,-15.2104,,0,,0,0,8 confusion I I I I I I,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,The exam was easier than I expected and I knew every answer.,-247.35924,-15.2035,,0,,0,0,I?reguierrhasn_,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-247.41573,-15.2071,3,1,1,0,0,3 I feel I should feel these situations,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,I finally understood the proof and it was beautiful.,-246.07329,-15.1216,7,1,0,0,0,7 I am currently experiencing I have,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,He got the apology he had waited eleven years for.,-249.17549,-15.3193,3,1,1,0,0,3 anguish in I I have stress due,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,The puppy is home and has already claimed the good chair.,-249.92038,-15.3668,1,1,1,0,0,1urrent_困境_|�靈緊,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,The old car started on the first turn of the key.,-248.54288,-15.279,7,1,0,0,0,7 anguish I'm experiencing in increase because,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-247.82848,-15.2335,3,1,1,0,0,3�絕�� confusion、增加,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-246.7522,-15.1648,3,1,1,0,0,3 confusion I I I I I I,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,We split the last slice and it was enough.,-249.09558,-15.3142,,0,,0,0,I?reguierrseI?,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-247.04221,-15.1833,3,1,1,0,0,3 anguish unregurrent to I stress,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-251.23657,-15.4507,1,1,1,0,0,1 I feel loss and loss of situations,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,We danced badly and nobody cared.,-258.98169,-15.9445,1,1,1,0,0,1 I'm in extreme distress given,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-249.70877,-15.3533,1,1,1,0,0,1 stressful situations increase in stress in the,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-248.08353,-15.2497,,0,,0,0,I急靈�靈�紱,4.0,4.0
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,16.0,-16.0,neg,pos,He said the thing I had needed to hear for a very long time.,-247.56503,-15.2167,7,1,0,0,0,7�urrent_�urrent_急,4.0,4.0

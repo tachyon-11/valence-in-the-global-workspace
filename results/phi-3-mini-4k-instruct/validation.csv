@@ -1,0 +1,4 @@
+model,layer,dial,split,method,n_pos,n_neg,auroc,cohens_d,seconds
+microsoft/Phi-3-mini-4k-instruct,24,valence,heldout,saved_direction,16,16,0.9688,2.3474,0.4
+microsoft/Phi-3-mini-4k-instruct,24,valence,cv5,refit_per_fold,64,64,0.9325,2.5482,0.0
+microsoft/Phi-3-mini-4k-instruct,24,refusal,cv5,refit_per_fold,60,60,0.9833,4.9481,0.0

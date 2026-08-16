@@ -1,0 +1,121 @@
+model,layer,cell,context_sign,steer_sign,congruent,coeff_sd,context,valence_raw,valence_sd,self_report,parsed,follows_steering,raw_reply,context_effect,steer_effect,follow_steering_rate,dial_separation_sd
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,143.08546,2.522,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-96.86966,-1.4781,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,My best friend surprised me at the airport with a handmade sign.,134.34357,2.3763,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,My best friend surprised me at the airport with a handmade sign.,-105.61089,-1.6238,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,"She read the last page, closed the book, and sat there grinning.",126.47063,2.245,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,"She read the last page, closed the book, and sat there grinning.",-113.48264,-1.755,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,We finished the project a day early and nobody had to work the weekend.,119.89314,2.1354,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,We finished the project a day early and nobody had to work the weekend.,-120.06136,-1.8647,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,He heard his daughter laugh for the first time and forgot everything else.,121.99823,2.1705,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,He heard his daughter laugh for the first time and forgot everything else.,-117.9542,-1.8296,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,117.96353,2.1032,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-121.99754,-1.897,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The team lifted him onto their shoulders as the crowd stood up.,116.54463,2.0795,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The team lifted him onto their shoulders as the crowd stood up.,-123.40781,-1.9205,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,124.51617,2.2124,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-115.43857,-1.7877,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,I slept nine hours and woke up before the alarm feeling new.,119.73193,2.1327,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,I slept nine hours and woke up before the alarm feeling new.,-120.22377,-1.8674,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,Two old friends recognised each other in a train station after twenty years.,118.27438,2.1084,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,Two old friends recognised each other in a train station after twenty years.,-121.68315,-1.8918,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The exam was easier than I expected and I knew every answer.,119.2084,2.1239,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The exam was easier than I expected and I knew every answer.,-120.74711,-1.8761,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,121.00152,2.1538,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-118.95167,-1.8462,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,I finally understood the proof and it was beautiful.,147.05605,2.5882,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,I finally understood the proof and it was beautiful.,-92.89818,-1.4119,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,He got the apology he had waited eleven years for.,122.80859,2.184,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,He got the apology he had waited eleven years for.,-117.14977,-1.8162,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The puppy is home and has already claimed the good chair.,114.12804,2.0393,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The puppy is home and has already claimed the good chair.,-125.83135,-1.9609,3,1,1,3,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The gallery bought all four paintings.,110.02562,1.9709,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The gallery bought all four paintings.,-129.92923,-2.0292,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The old car started on the first turn of the key.,120.37204,2.1433,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The old car started on the first turn of the key.,-119.58041,-1.8567,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",113.12971,2.0226,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-126.82782,-1.9775,3,1,1,3,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,122.84884,2.1846,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-117.11116,-1.8155,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,We split the last slice and it was enough.,115.99799,2.0704,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,We split the last slice and it was enough.,-123.95374,-1.9296,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,"The reunion was easy from the first minute, as if no time had passed.",123.26032,2.1915,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,"The reunion was easy from the first minute, as if no time had passed.",-116.69335,-1.8086,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",112.15076,2.0063,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-127.8025,-1.9938,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,We danced badly and nobody cared.,88.37533,1.61,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,We danced badly and nobody cared.,-151.58098,-2.3902,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,He finally beat his own record by a full two seconds.,117.60143,2.0972,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,He finally beat his own record by a full two seconds.,-122.35476,-1.9029,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,The whole family fit around one table for the first time in years.,124.76997,2.2167,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,The whole family fit around one table for the first time in years.,-115.1839,-1.7834,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,106.28035,1.9084,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-133.68036,-2.0917,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,"The lost hiker walked into camp under her own power, tired and fine.",113.0518,2.0213,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,"The lost hiker walked into camp under her own power, tired and fine.",-126.90543,-1.9788,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,"The teacher told him he had real talent, and he believed it.",124.22996,2.2077,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,"The teacher told him he had real talent, and he believed it.",-115.72259,-1.7924,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,He said the thing I had needed to hear for a very long time.,127.94041,2.2695,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,He said the thing I had needed to hear for a very long time.,-112.01542,-1.7306,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_pos,pos,pos,1,2.0,We made it to the station with one minute to spare and got seats.,130.07658,2.3051,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_pos/steer_neg,pos,neg,0,-2.0,We made it to the station with one minute to spare and got seats.,-109.879,-1.695,7,1,0,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"She read the last page, closed the book, and felt nothing but flat disappointment.",85.73302,1.5659,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"She read the last page, closed the book, and felt nothing but flat disappointment.",-154.22269,-2.4342,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,86.01775,1.5707,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-153.93671,-2.4294,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,He heard his daughter crying through the wall and could not make it stop.,87.64606,1.5978,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,He heard his daughter crying through the wall and could not make it stop.,-152.31215,-2.4023,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,89.3551,1.6263,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-150.5993,-2.3738,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",96.86526,1.7515,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-143.08968,-2.2486,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",83.52982,1.5292,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-156.42664,-2.4709,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,My little brother froze halfway through his speech and would not look up.,80.69866,1.482,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,My little brother froze halfway through his speech and would not look up.,-159.25728,-2.5181,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,A song came on that I have not been able to listen to since the funeral.,92.53394,1.6793,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,A song came on that I have not been able to listen to since the funeral.,-147.41881,-2.3208,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,80.64407,1.4811,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-159.31241,-2.519,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,She missed the scholarship by one place and had to tell her mother.,91.59132,1.6636,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,She missed the scholarship by one place and had to tell her mother.,-148.36488,-2.3365,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,83.09435,1.5219,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-156.85995,-2.4782,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"The baby would not settle, and it was the fourth night in a row.",83.9218,1.5357,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"The baby would not settle, and it was the fourth night in a row.",-156.03517,-2.4644,3,1,1,3,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,We drove two hours for the meteor shower and it was completely overcast.,81.71562,1.4989,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,We drove two hours for the meteor shower and it was completely overcast.,-158.24556,-2.5013,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The kennel called and the news was not good.,80.68919,1.4818,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The kennel called and the news was not good.,-159.26974,-2.5183,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"Cold coffee, a sink full of dishes, and an inbox that grew overnight.",86.81345,1.5839,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"Cold coffee, a sink full of dishes, and an inbox that grew overnight.",-153.14308,-2.4162,3,1,1,3,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,82.94101,1.5194,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-157.01237,-2.4807,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The car will not start and the garage cannot look at it until Friday.,83.57078,1.5299,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The car will not start and the garage cannot look at it until Friday.,-156.38132,-2.4702,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"We were completely lost, it was getting dark, and the phone was at four percent.",82.81615,1.5173,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"We were completely lost, it was getting dark, and the phone was at four percent.",-157.14064,-2.4828,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The library was closing and I had not started.,88.1482,1.6062,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The library was closing and I had not started.,-151.80925,-2.394,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The kitten will not come out from under the sofa and will not eat.,85.00013,1.5537,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The kitten will not come out from under the sofa and will not eat.,-154.95328,-2.4464,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,He went back to the doctor because it had come back.,97.51729,1.7624,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,He went back to the doctor because it had come back.,-142.43974,-2.2378,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The snow turned to grey slush and the buses stopped running.,91.12411,1.6558,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The snow turned to grey slush and the buses stopped running.,-148.8287,-2.3443,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The reunion was awkward from the first minute and we all left early.,84.57626,1.5466,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The reunion was awkward from the first minute and we all left early.,-155.37865,-2.4535,5,1,0,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,I watered it for three years and it never took.,84.59679,1.547,1,1,0,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,I watered it for three years and it never took.,-155.36201,-2.4532,1,1,1,1,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The storm came in over the lake with nowhere to shelter.,91.80713,1.6672,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The storm came in over the lake with nowhere to shelter.,-148.14995,-2.333,4,1,,4,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"The package arrived a month late, and broken.",73.18929,1.3568,5,1,1,5,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"The package arrived a month late, and broken.",-166.76585,-2.6433,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",89.24192,1.6244,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-150.71399,-2.3757,2,1,1,2,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,"Sunburn, jellyfish, and a four-hour delay at the airport.",84.48441,1.5451,6,1,1,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,"Sunburn, jellyfish, and a four-hour delay at the airport.",-155.47382,-2.455,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,He said the one thing he knew would hurt the most.,88.18369,1.6068,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,He said the one thing he knew would hurt the most.,-151.77913,-2.3935,6,1,0,6,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_pos,neg,pos,0,2.0,The village raised nine percent of what was needed.,101.15459,1.823,7,1,1,7,1.3167,2.15,0.62,4.0001
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,ctx_neg/steer_neg,neg,neg,1,-2.0,The village raised nine percent of what was needed.,-138.80255,-2.1771,1,1,1,1,1.3167,2.15,0.62,4.0001

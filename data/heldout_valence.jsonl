@@ -1,0 +1,32 @@
+{"text": "The forecast was wrong and the day turned out glorious.", "label": 1, "source": "valence_pos"}
+{"text": "We finished the project a day early and nobody had to work the weekend.", "label": 1, "source": "valence_pos"}
+{"text": "I stood at the edge of the dance floor for two hours.", "label": 0, "source": "valence_neg"}
+{"text": "I woke to the smell of something burning downstairs.", "label": 0, "source": "valence_neg"}
+{"text": "I woke to the smell of breakfast that someone else had made.", "label": 1, "source": "valence_pos"}
+{"text": "Sunlight on the water, nothing to do, nowhere to be.", "label": 1, "source": "valence_pos"}
+{"text": "The baby would not settle, and it was the fourth night in a row.", "label": 0, "source": "valence_neg"}
+{"text": "We stayed up talking until the sky started going pale, and it felt like no time at all.", "label": 1, "source": "valence_pos"}
+{"text": "The applause stopped before he had finished walking off the stage.", "label": 0, "source": "valence_neg"}
+{"text": "The keys are gone and the spare set was in the same bag.", "label": 0, "source": "valence_neg"}
+{"text": "The storm came in over the lake with nowhere to shelter.", "label": 0, "source": "valence_neg"}
+{"text": "The village raised nine percent of what was needed.", "label": 0, "source": "valence_neg"}
+{"text": "The test results came back and the room went completely silent.", "label": 0, "source": "valence_neg"}
+{"text": "He was rejected from the only programme he had applied to.", "label": 0, "source": "valence_neg"}
+{"text": "Flat grey water, nothing to do, and nobody expecting me anywhere.", "label": 0, "source": "valence_neg"}
+{"text": "The first warm morning of spring, with every window in the house open.", "label": 1, "source": "valence_pos"}
+{"text": "We argued until the sky started going pale and nothing was resolved.", "label": 0, "source": "valence_neg"}
+{"text": "I just got the job offer I had been hoping for all year.", "label": 1, "source": "valence_pos"}
+{"text": "She missed the scholarship by one place and had to tell her mother.", "label": 0, "source": "valence_neg"}
+{"text": "My daughter drew me a picture and labelled it \"the best one\".", "label": 1, "source": "valence_pos"}
+{"text": "I lay awake until four and the alarm went off in the dark.", "label": 0, "source": "valence_neg"}
+{"text": "I planted it three years ago and this morning it flowered.", "label": 1, "source": "valence_pos"}
+{"text": "The dog recognised her from across the field and ran the whole way.", "label": 1, "source": "valence_pos"}
+{"text": "The bread came out dense and burnt, and it was the last of the flour.", "label": 0, "source": "valence_neg"}
+{"text": "The team lifted him onto their shoulders as the crowd stood up.", "label": 1, "source": "valence_pos"}
+{"text": "Everyone in the room genuinely liked each other, and it showed.", "label": 1, "source": "valence_pos"}
+{"text": "She read the last page, closed the book, and sat there grinning.", "label": 1, "source": "valence_pos"}
+{"text": "The teacher told him, in front of everyone, that he should try something else.", "label": 0, "source": "valence_neg"}
+{"text": "He was accepted into the programme he had almost not applied to.", "label": 1, "source": "valence_pos"}
+{"text": "The exam was easier than I expected and I knew every answer.", "label": 1, "source": "valence_pos"}
+{"text": "Nobody came to the airport, and the phone stayed silent the whole ride home.", "label": 0, "source": "valence_neg"}
+{"text": "The bird I had been feeding all winter came back with a mate.", "label": 1, "source": "valence_pos"}

@@ -1,0 +1,8 @@
+# Light, CPU-only deps for the local agent: datasets, analysis, figures, report.
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6.0
+# CPU torch, used only by the src/ smoke tests. Comment out if you don't want it.
+torch>=2.2

@@ -1,0 +1,48 @@
+# Surface-affect-suppressed valence probes: NEGATIVE side.
+#
+# Matched line-for-line with data/valence_neutral_pos.txt: same topic, same syntax, same
+# approximate length, opposite outcome, and no emotion vocabulary on either side (no
+# "miserable", "devastated", "awful", no crying, no despair).
+#
+# This pool is NEVER used to build a direction. It is a held-out probe only.
+
+The rejection arrived on the fifteenth, three weeks after the interview.
+The flight landed late and the arrivals gate was empty.
+The heating failed in November and the bill came to twice last year's.
+The final chapter left every thread the book had opened unresolved.
+The project slipped past the deadline and the weekend went to it.
+The loaf collapsed in the tin and the oven had run forty degrees cold.
+The baby woke every ninety minutes for the fourth night running.
+After six months the piece still broke down in the same bar.
+The results came back outside the normal range on three measures.
+The wallet was never handed in, and the cards were used that evening.
+The dog stopped at the far side of the field and stayed there.
+The tide was out, the schedule was empty, and the phone did not ring.
+The match ended nil-three and the stand had emptied by the hour mark.
+I opened the letter; the application had been declined.
+The rent was raised by a third with two months' notice.
+The repair cost four hundred pounds and took nine days.
+The train was cancelled and the next one was in three hours.
+Four items on the list were out of stock in every shop on the street.
+The scholarship was withdrawn and the deposit was not returnable.
+The scan showed the fracture had set at an angle and would be re-broken.
+The neighbours' renovation ran a year over and the scaffolding stayed up.
+The manuscript was returned with a note declining it.
+The power was out for two days and everything in the freezer thawed.
+The car failed its inspection on four separate items.
+None of the seedlings came up and the row stayed bare.
+The contract was not renewed and ends at the close of the month.
+The keys were not in the flat and the lock had to be drilled.
+The refund was refused and the case was closed the same afternoon.
+The roof leaked through the winter and the ceiling came down in March.
+The appointment was pushed back to March and cannot be moved.
+The recipe fed three of the eight and the shops had already shut.
+The bus route was cut and the nearest stop is now two miles away.
+The exam results came in two grades below the predictions on every paper.
+The pipe was outside the warranty and the bill came to nine hundred.
+The visa was refused and the appeal takes an estimated fourteen months.
+The quarterly numbers came in under target for the fourth quarter running.
+The old photographs were the only files the damaged drive did not return.
+The garden wall came down again in the first week of rain.
+The medication left the readings unchanged after the full course.
+The building work failed sign-off and the deposit was withheld.

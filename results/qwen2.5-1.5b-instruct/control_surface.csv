@@ -1,0 +1,6 @@
+model,model_slug,layer,n_layers,probe,direction,system_prompt,n_pos,n_neg,auroc,cohens_d,note,cosine_main_vs_neutral_direction
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,neutral_vocabulary,valence (main),default,40,40,0.9363,2.1282,no emotion words in either class,0.8821
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,main_items,valence (main),suppressed,80,80,0.9838,3.0832,surface affect discouraged by the system prompt,0.8821
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,main_items,valence (main),instrument,80,80,0.99,2.7987,surface affect discouraged by the system prompt,0.8821
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,main_items,valence (main),default,80,80,0.9792,2.6741,reference point for the persona rows,0.8821
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,main_items,valence (from neutral items),default,80,80,0.973,2.5687,"direction built only from affect-free text, applied to the main set",0.8821

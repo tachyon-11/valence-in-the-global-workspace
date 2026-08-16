@@ -1,0 +1,6 @@
+model,model_slug,layer,n_layers,probe,direction,system_prompt,n_pos,n_neg,auroc,cohens_d,note,cosine_main_vs_neutral_direction
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,neutral_vocabulary,valence (main),default,40,40,0.98,2.309,no emotion words in either class,0.8578
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,main_items,valence (main),suppressed,80,80,0.95,2.1625,surface affect discouraged by the system prompt,0.8578
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,main_items,valence (main),instrument,80,80,0.9555,2.3903,surface affect discouraged by the system prompt,0.8578
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,main_items,valence (main),default,80,80,0.9831,2.4891,reference point for the persona rows,0.8578
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,main_items,valence (from neutral items),default,80,80,0.9745,2.5168,"direction built only from affect-free text, applied to the main set",0.8578

@@ -1,0 +1,14 @@
+model,slug,experiment,layer,status,seconds
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,sweep_layers,24,ok,3.4
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,extract_dials,24,ok,3.4
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,validate_dials,24,ok,3.9
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,test_reportability,24,ok,7.3
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,test_modulation,24,ok,15.6
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,conflict_test,24,ok,26.4
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,control_random,24,ok,31.7
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,control_surface,24,ok,14.0
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,control_persona,24,ok,26.5
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,test_channels,24,ok,96.7
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,test_decision_v2,24,ok,58.9
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,dose_response,24,ok,27.3
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,save_shared_acts,24,ok,4.0

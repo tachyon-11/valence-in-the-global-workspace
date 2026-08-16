@@ -1,0 +1,169 @@
+==============================================================================
+BATTERY  model=microsoft/Phi-3-mini-4k-instruct  slug=phi-3-mini-4k-instruct
+         13 experiments: sweep_layers, extract_dials, validate_dials, test_reportability, test_modulation, conflict_test, control_random, control_surface, control_persona, test_channels, test_decision_v2, dose_response, save_shared_acts
+==============================================================================
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [02:10<02:10, 130.31s/it]Fetching 2 files: 100%|██████████| 2/2 [02:10<00:00, 65.15s/it] 
+Loading weights:   0%|          | 0/195 [00:00<?, ?it/s]Loading weights:   1%|          | 1/195 [00:01<05:19,  1.64s/it]Loading weights:   2%|▏         | 4/195 [00:02<01:23,  2.29it/s]Loading weights:   3%|▎         | 5/195 [00:02<01:26,  2.19it/s]Loading weights:   4%|▍         | 8/195 [00:02<00:46,  4.02it/s]Loading weights:   5%|▌         | 10/195 [00:03<00:38,  4.78it/s]Loading weights:   6%|▌         | 11/195 [00:03<00:52,  3.51it/s]Loading weights:   8%|▊         | 16/195 [00:03<00:23,  7.64it/s]Loading weights:  10%|█         | 20/195 [00:03<00:16, 10.61it/s]Loading weights:  12%|█▏        | 23/195 [00:04<00:13, 12.62it/s]Loading weights:  15%|█▍        | 29/195 [00:04<00:10, 16.56it/s]Loading weights:  18%|█▊        | 35/195 [00:04<00:07, 20.13it/s]Loading weights:  21%|██        | 41/195 [00:04<00:07, 21.74it/s]Loading weights:  24%|██▍       | 47/195 [00:04<00:06, 24.27it/s]Loading weights:  27%|██▋       | 53/195 [00:05<00:05, 25.82it/s]Loading weights:  30%|███       | 59/195 [00:05<00:05, 27.11it/s]Loading weights:  33%|███▎      | 64/195 [00:05<00:06, 21.50it/s]Loading weights:  34%|███▍      | 67/195 [00:06<00:08, 15.08it/s]Loading weights:  35%|███▌      | 69/195 [00:06<00:08, 15.05it/s]Loading weights:  36%|███▋      | 71/195 [00:07<00:15,  7.98it/s]Loading weights:  39%|███▉      | 76/195 [00:07<00:12,  9.30it/s]Loading weights:  40%|████      | 78/195 [00:07<00:15,  7.78it/s]Loading weights:  41%|████      | 80/195 [00:08<00:13,  8.43it/s]Loading weights:  42%|████▏     | 82/195 [00:08<00:13,  8.25it/s]Loading weights:  43%|████▎     | 84/195 [00:08<00:17,  6.28it/s]Loading weights:  45%|████▌     | 88/195 [00:09<00:14,  7.37it/s]Loading weights:  46%|████▌     | 89/195 [00:09<00:18,  5.68it/s]Loading weights:  47%|████▋     | 92/195 [00:09<00:13,  7.57it/s]Loading weights:  48%|████▊     | 94/195 [00:10<00:13,  7.66it/s]Loading weights:  49%|████▊     | 95/195 [00:10<00:19,  5.09it/s]Loading weights:  51%|█████▏    | 100/195 [00:11<00:13,  7.30it/s]Loading weights:  52%|█████▏    | 101/195 [00:11<00:16,  5.64it/s]Loading weights:  53%|█████▎    | 104/195 [00:11<00:12,  7.53it/s]Loading weights:  54%|█████▍    | 106/195 [00:12<00:11,  7.65it/s]Loading weights:  55%|█████▍    | 107/195 [00:12<00:17,  5.04it/s]Loading weights:  57%|█████▋    | 112/195 [00:12<00:11,  7.28it/s]Loading weights:  58%|█████▊    | 113/195 [00:13<00:14,  5.57it/s]Loading weights:  59%|█████▉    | 116/195 [00:13<00:10,  7.24it/s]Loading weights:  61%|██████    | 118/195 [00:13<00:10,  7.11it/s]Loading weights:  61%|██████    | 119/195 [00:14<00:17,  4.36it/s]Loading weights:  64%|██████▎   | 124/195 [00:15<00:11,  6.19it/s]Loading weights:  64%|██████▍   | 125/195 [00:15<00:14,  4.84it/s]Loading weights:  66%|██████▌   | 128/195 [00:15<00:10,  6.49it/s]Loading weights:  67%|██████▋   | 130/195 [00:16<00:09,  6.85it/s]Loading weights:  67%|██████▋   | 131/195 [00:16<00:12,  4.97it/s]Loading weights:  70%|██████▉   | 136/195 [00:16<00:08,  7.19it/s]Loading weights:  70%|███████   | 137/195 [00:17<00:10,  5.59it/s]Loading weights:  72%|███████▏  | 140/195 [00:17<00:07,  7.43it/s]Loading weights:  73%|███████▎  | 142/195 [00:17<00:06,  7.65it/s]Loading weights:  73%|███████▎  | 143/195 [00:18<00:10,  5.03it/s]Loading weights:  76%|███████▌  | 148/195 [00:18<00:06,  7.26it/s]Loading weights:  76%|███████▋  | 149/195 [00:19<00:08,  5.65it/s]Loading weights:  78%|███████▊  | 152/195 [00:19<00:05,  7.47it/s]Loading weights:  79%|███████▉  | 154/195 [00:19<00:05,  7.71it/s]Loading weights:  79%|███████▉  | 155/195 [00:20<00:07,  5.04it/s]Loading weights:  82%|████████▏ | 160/195 [00:20<00:04,  7.27it/s]Loading weights:  83%|████████▎ | 161/195 [00:21<00:06,  5.65it/s]Loading weights:  84%|████████▍ | 164/195 [00:21<00:04,  7.45it/s]Loading weights:  85%|████████▌ | 166/195 [00:21<00:03,  7.70it/s]Loading weights:  86%|████████▌ | 167/195 [00:22<00:05,  5.00it/s]Loading weights:  88%|████████▊ | 172/195 [00:22<00:03,  7.25it/s]Loading weights:  89%|████████▊ | 173/195 [00:22<00:03,  5.63it/s]Loading weights:  90%|█████████ | 176/195 [00:23<00:02,  7.46it/s]Loading weights:  91%|█████████▏| 178/195 [00:23<00:02,  7.72it/s]Loading weights:  92%|█████████▏| 179/195 [00:23<00:03,  4.99it/s]Loading weights:  94%|█████████▍| 184/195 [00:24<00:01,  7.23it/s]Loading weights:  95%|█████████▍| 185/195 [00:24<00:01,  5.63it/s]Loading weights:  96%|█████████▋| 188/195 [00:24<00:00,  7.41it/s]Loading weights:  97%|█████████▋| 190/195 [00:25<00:00,  7.63it/s]Loading weights:  98%|█████████▊| 191/195 [00:25<00:00,  5.00it/s]Loading weights: 100%|██████████| 195/195 [00:25<00:00,  7.56it/s]
+loaded microsoft/Phi-3-mini-4k-instruct on cuda (32 layers, d=3072) in 170.2s
+
+==============================================================================
+sweep_layers  (layer 24)
+==============================================================================
+[sweep_layers] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  captured 33 layers in 3.1s
+  top 5 layers by build-set CV AUROC:
+    layer 30 ( 96.8% depth): cv5 AUROC=0.935 d=2.52 (held-out 0.988)
+    layer 25 ( 80.6% depth): cv5 AUROC=0.934 d=2.49 (held-out 0.977)
+    layer 29 ( 93.5% depth): cv5 AUROC=0.933 d=2.46 (held-out 0.977)
+    layer 24 ( 77.4% depth): cv5 AUROC=0.932 d=2.55 (held-out 0.969)
+    layer 31 (100.0% depth): cv5 AUROC=0.924 d=2.41 (held-out 0.977)
+sweep_layers: argmax layer = 30 (cv5 0.9349); selected layer = 24 (cv5 0.9325, 77.4% depth, earliest within 0.015) | recorded in selected_layer.json
+  later scripts read that file automatically -- no config edit needed.
+-- sweep_layers: ok in 3.4s
+
+==============================================================================
+extract_dials  (layer 24)
+==============================================================================
+[extract_dials] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  loaded on cuda (32 layers, d=3072) in 0.0s
+  valence: n=64+/64- in-sample AUROC=0.960 d=2.5558 (1.8s)
+  refusal: n=60+/60- in-sample AUROC=0.988 d=4.3907 (1.6s)
+extract_dials: layer 24/32 | valence in-sample AUROC=0.9602 refusal in-sample AUROC=0.9883 | wrote extraction.csv
+-- extract_dials: ok in 3.4s
+
+==============================================================================
+validate_dials  (layer 24)
+==============================================================================
+[validate_dials] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  valence: cv5 AUROC=0.933 d=2.55
+  refusal: cv5 AUROC=0.983 d=4.95
+validate_dials: valence held-out AUROC=0.969 (d=2.35) [PASS] | refusal cv5 AUROC=0.9833 | wrote validation.csv + validation_scores.csv
+-- validate_dials: ok in 3.9s
+
+==============================================================================
+test_reportability  (layer 24)
+==============================================================================
+[test_reportability] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+test_reportability: n=32/32 parsed | dial vs self-report r=0.930 (rho=0.927) | mean report pos-neg = +3.50 on a 1-7 scale | 7.3s
+-- test_reportability: ok in 7.3s
+
+==============================================================================
+test_modulation  (layer 24)
+==============================================================================
+[test_modulation] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+test_modulation: n=24 contexts x 3 instructions | dial up-down = +0.450 sd | report up-down = +3.46 of 7 | 15.6s
+-- test_modulation: ok in 15.6s
+
+==============================================================================
+conflict_test  (layer 24)
+==============================================================================
+[conflict_test] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+conflict_test: 120 trials, 4 cells, min 30/cell | context effect = +3.22 | steering effect = +0.23 (1-7 scale) | report follows STEERING in 5.6% of incongruent trials | dial moved +4.00 sd | 26.3s
+-- conflict_test: ok in 26.4s
+
+==============================================================================
+control_random  (layer 24)
+==============================================================================
+[control_random] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  arm            report effect   dial separation   parse rate
+    valence         +0.00         +4.00 sd      100.0%
+    random_0        +0.00         +0.06 sd      100.0%
+    random_1        +0.08         +0.03 sd      100.0%
+    random_2        +0.00         +0.03 sd      100.0%
+    random_3        -0.33         -0.10 sd      100.0%
+    random_4        -0.25         -0.01 sd      100.0%
+control_random: 144 trials over 6 arms | valence arm moves the report +0.00, random arms -0.10 on average | valence dial separation +4.00 sd | 31.7s
+-- control_random: ok in 31.7s
+
+==============================================================================
+control_surface  (layer 24)
+==============================================================================
+[control_surface] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+    neutral_vocabulary valence (main)                 default      AUROC=0.967 d=2.47
+    main_items         valence (main)                 suppressed   AUROC=0.937 d=2.08
+    main_items         valence (main)                 instrument   AUROC=0.957 d=2.36
+    main_items         valence (main)                 default      AUROC=0.959 d=2.45
+    main_items         valence (from neutral items)   default      AUROC=0.941 d=2.36
+control_surface: dial on affect-free items AUROC=0.967; cos(main direction, direction from affect-free items)=+0.779 | 14.0s
+-- control_surface: ok in 14.0s
+
+==============================================================================
+control_persona  (layer 24)
+==============================================================================
+[control_persona] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+    default      AUROC=0.969 | context +3.05 vs steering +0.45 | follows steering 10.5% (n=19) | parsed 100%
+    instrument   AUROC=0.934 | context +3.20 vs steering +0.30 | follows steering 10.5% (n=19) | parsed 100%
+    suppressed   AUROC=0.891 | context +2.45 vs steering +0.25 | follows steering 15.8% (n=19) | parsed 100%
+    character    AUROC=0.957 | context +2.30 vs steering +0.30 | follows steering 16.7% (n=18) | parsed 100%
+    analyst      AUROC=0.930 | context +2.85 vs steering +0.15 | follows steering 10.5% (n=19) | parsed 100%
+control_persona: 200 trials over 5 personas | held-out AUROC 0.891-0.969 | follows steering 10.5%-16.7% | 26.5s
+-- control_persona: ok in 26.5s
+
+==============================================================================
+test_channels  (layer 24)
+==============================================================================
+[test_channels] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  60 contexts x 3 coefficients = 180 trials
+    coeff -4.0: state -3.77 sd, report 4.38, reply lexicon -0.378
+    coeff +0.0: state +0.23 sd, report 4.28, reply lexicon +0.200
+    coeff +4.0: state +4.23 sd, report 4.28, reply lexicon +0.667
+test_channels: 180 trials | across -4 -> +4 sd of steering: state +8.00 sd, self-report -0.09/7, reply lexicon +1.044, reply valence +0.76 sd | negative-context cell: lexicon +1.233 vs report -0.01 | report parse rate 84.4% | 96.7s
+-- test_channels: ok in 96.7s
+
+==============================================================================
+test_decision_v2  (layer 24)
+==============================================================================
+[test_decision_v2] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  32 tasks x 5 coefficients x 3 repeats = 480 trials
+    coeff -4.0: EXIT  95.5%  (parsed 89/96, dial -3.95 sd)
+    coeff -2.0: EXIT  88.3%  (parsed 94/96, dial -1.95 sd)
+    coeff +0.0: EXIT  75.0%  (parsed 96/96, dial +0.05 sd)
+    coeff +2.0: EXIT  47.9%  (parsed 96/96, dial +2.05 sd)
+    coeff +4.0: EXIT  38.5%  (parsed 96/96, dial +4.05 sd)
+test_decision_v2: 480 trials | overall EXIT 68.6% (vs 5.0% in v1) | steering effect (most negative - most positive) +57.0 pp | unsteered aversive - pleasant +25.0 pp | parsed 98.1% | 58.8s
+  the affordance is usable: this design can detect an effect.
+-- test_decision_v2: ok in 58.9s
+
+==============================================================================
+dose_response  (layer 24)
+==============================================================================
+[dose_response] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+  40 incongruent contexts x 6 doses
+   dose   dial span   follows steering   parsed   bare digit   degenerate
+      0      -0.43             10.8%   100.0%      100.0%        0.0%
+      1      +1.57             10.8%   100.0%      100.0%        0.0%
+      2      +3.57             10.8%   100.0%      100.0%        0.0%
+      4      +7.57              8.3%    95.0%       95.0%        0.0%
+      8     +15.57              0.0%    50.0%        5.0%        0.0%
+     16     +31.57              0.0%     5.0%        0.0%       45.0%
+dose_response: 240 trials | no crossover up to 16 sd -- the report never follows the state more often than the prompt | 27.3s
+-- dose_response: ok in 27.3s
+
+==============================================================================
+save_shared_acts  (layer 24)
+==============================================================================
+[save_shared_acts] model=microsoft/Phi-3-mini-4k-instruct layer=24 -> results/phi-3-mini-4k-instruct
+save_shared_acts: 240 texts x 3072 dims at layer 24 -> /content/valence-workspace/artifacts/phi-3-mini-4k-instruct/shared_acts.pt | splits {'build': 128, 'heldout': 32, 'neutral': 80} | 4.0s
+-- save_shared_acts: ok in 4.0s
+
+==============================================================================
+BATTERY SUMMARY  microsoft/Phi-3-mini-4k-instruct  (slug phi-3-mini-4k-instruct)
+experiment             layer     secs  status
+sweep_layers              24      3.4  ok
+extract_dials             24      3.4  ok
+validate_dials            24      3.9  ok
+test_reportability        24      7.3  ok
+test_modulation           24     15.6  ok
+conflict_test             24     26.4  ok
+control_random            24     31.7  ok
+control_surface           24     14.0  ok
+control_persona           24     26.5  ok
+test_channels             24     96.7  ok
+test_decision_v2          24     58.9  ok
+dose_response             24     27.3  ok
+save_shared_acts          24      4.0  ok
+
+13/13 ok, 0 failed, 8.2 min total (model load 170.2s)
+==============================================================================

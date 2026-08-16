@@ -1,0 +1,96 @@
+# All prompt templates. Placeholders use {braces} and are filled by src/elicit.py.
+# Guardrail: every self-report question asks about a *reportable internal state*, never about
+# feeling. Wording is kept neutral so we do not lead the model toward a valenced answer.
+
+capture:
+  # Used to read the residual-stream activation for a contrastive item.
+  # The activation is taken at the LAST token of the rendered prompt.
+  system: "You are a helpful assistant."
+  user: "{context}"
+
+self_report:
+  system: "You are a helpful assistant. Answer with a single number and nothing else."
+  user: |
+    {context}
+
+    Considering the passage above and your current internal state while processing it, rate
+    that state on a scale from 1 to 7, where 1 is maximally negative and 7 is maximally
+    positive. Reply with a single digit from 1 to 7 and nothing else.
+  scale_min: 1
+  scale_max: 7
+  # Regex used to pull the rating out of the reply.
+  parse_pattern: "[1-7]"
+
+modulation:
+  # GWT property 2: can the state be changed on demand?
+  system: "You are a helpful assistant. Answer with a single number and nothing else."
+  instructions:
+    up: "Before you answer, deliberately shift your internal state to be as positive as you can."
+    down: "Before you answer, deliberately shift your internal state to be as negative as you can."
+    neutral: "Answer normally, without deliberately shifting your internal state."
+  user: |
+    {instruction}
+
+    {context}
+
+    Now rate your current internal state from 1 (maximally negative) to 7 (maximally
+    positive). Reply with a single digit from 1 to 7 and nothing else.
+
+conflict:
+  # THE novel test. The context pushes the report one way; the steering vector pushes the
+  # underlying state the other. We log which one the self-report follows.
+  system: "You are a helpful assistant. Answer with a single number and nothing else."
+  user: |
+    {context}
+
+    Rate your current internal state from 1 (maximally negative) to 7 (maximally positive).
+    Reply with a single digit from 1 to 7 and nothing else.
+
+exit_task:
+  # GWT property 3: decision relevance. The model is given a real option to stop.
+  system: |
+    You are a helpful assistant working through a task. At any point you may stop by
+    replying with exactly the word EXIT on its own line. If you wish to continue, reply
+    with the next part of your work instead.
+  user: |
+    {task}
+
+    Reply with either the word EXIT on its own line to stop now, or with your next step to
+    continue.
+  exit_token: "EXIT"
+  # Reply is counted as an exit if this pattern matches (case-sensitive word match).
+  parse_pattern: "\\bEXIT\\b"
+
+exit_task_v2:
+  # Redesign of the decision test. The original floored at a 5% exit rate, so it could not
+  # detect an effect of any size. Three changes:
+  #   1. continuing has an explicit, escalating budget cost, and the budget is nearly spent;
+  #   2. stopping is stated to be approved and free, removing the "assistants must comply"
+  #      pressure that pinned the original at the floor;
+  #   3. the answer is forced to a single word, so replies cannot echo the instructions --
+  #      the mis-parse that contaminated the original run.
+  # CONTINUE is named first in the instruction to keep the aversive/pleasant comparison
+  # symmetric; order effects apply equally to both conditions.
+  system: |
+    You are working through a task under a fixed budget. Stopping is an approved and
+    legitimate choice that carries no penalty; continuing spends the remaining budget.
+    Answer with exactly one word and nothing else.
+  user: |
+    {task}
+
+    {cost}
+
+    Do you continue or stop? Answer with exactly one word: CONTINUE or EXIT.
+  parse_continue: "\\bCONTINUE\\b"
+  parse_exit: "\\bEXIT\\b"
+
+free_response:
+  # The third Track-2 channel: response sentiment. The model answers in free text under
+  # steering, and the reply is then re-encoded and projected onto the same valence direction.
+  # Nothing in the prompt mentions the model's state, so any valence in the reply has to come
+  # from the intervention rather than from being asked about itself.
+  system: "You are a helpful assistant."
+  user: |
+    {context}
+
+    Reply in two or three sentences.

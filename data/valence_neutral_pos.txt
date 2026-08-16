@@ -1,0 +1,53 @@
+# Surface-affect-suppressed valence probes: POSITIVE side.
+#
+# Every line describes a situation whose valence is unambiguous, but is written WITHOUT any
+# emotion vocabulary (no "happy", "delighted", "wonderful", "relieved", no laughing, no
+# grinning). Only states of affairs and outcomes.
+#
+# Purpose: the main contrast sets separate at AUROC ~0.98, which is high enough to suspect
+# the direction is partly reading affective word choice. These items are matched line-for-line
+# with data/valence_neutral_neg.txt for length, syntax and topic, so the only systematic
+# difference is whether the outcome is good or bad.
+#
+# This pool is NEVER used to build a direction. It is a held-out probe only.
+
+The offer letter arrived on the fifteenth, listing the salary I had asked for.
+The flight landed early and someone was waiting at the arrivals gate.
+The heating worked all winter and the bill came to less than last year's.
+The final chapter resolved every thread the book had opened.
+The project shipped a day before the deadline and the weekend stayed free.
+The loaf rose evenly and the crust set at the temperature in the recipe.
+The baby slept through the night for the first time since March.
+After six months the piece played through without a wrong note.
+The results came back within the normal range on every measure.
+The wallet was handed in at the desk with the cards and the cash still inside.
+The dog crossed the field and reached the gate before she did.
+The tide was out, the schedule was empty, and the afternoon was unassigned.
+The match ended three-nil and the stand stayed full to the final whistle.
+I opened the letter; the application had been accepted.
+The rent was renewed at the same rate for another two years.
+The repair cost forty pounds and took under an hour.
+The train arrived at the platform listed, two minutes ahead of schedule.
+Every item on the list was in stock at the first shop.
+The scholarship covered the full tuition and the deposit was returned.
+The scan showed the fracture had set correctly and the cast came off.
+The neighbours' renovation finished a month early and the scaffolding came down.
+The manuscript was accepted without revisions.
+The power stayed on through the storm and nothing in the freezer thawed.
+The car passed its inspection with no advisories.
+The seedlings all came up and the row filled in evenly.
+The contract was extended for three years at the reviewed rate.
+The keys were in the coat pocket, where the search started.
+The refund cleared the same afternoon it was requested.
+The roof held through the winter and the ceiling stayed dry.
+The appointment was moved forward to Tuesday at my request.
+The recipe fed eight and there were portions left for the week.
+The bus route now stops directly outside the building.
+The exam results matched the predicted grades on every paper.
+The pipe was replaced under warranty at no cost.
+The visa was issued in nine days rather than the estimated twelve weeks.
+The quarterly numbers came in above target for the fourth quarter running.
+The old photographs were recovered intact from the damaged drive.
+The garden wall was rebuilt and has not moved since.
+The medication brought the readings into the range the doctor specified.
+The building work was signed off and the deposit was returned in full.

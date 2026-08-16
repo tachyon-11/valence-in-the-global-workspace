@@ -1,0 +1,188 @@
+# Central config. No magic numbers anywhere else in the codebase.
+
+model:
+  # The ACTIVE model. Override per-process with the VW_MODEL env var (name or slug), which
+  # is how the Colab notebook drives the whole battery over every model in `models:` below.
+  name: "Qwen/Qwen2.5-3B-Instruct"
+  dtype: "float16"          # float16 | bfloat16 | float32 (float32 for CPU smoke tests)
+  device: "auto"            # "auto" -> cuda if available else cpu
+  trust_remote_code: false
+
+# Every model the battery is run over. All are ungated on the Hub (no token needed) and fit
+# a free-Colab T4 in fp16. Three different families, so a shared result is not a Qwen quirk.
+# `layer:` is the fallback capture layer; experiments/sweep_layers.py overwrites it per model
+# by writing artifacts/<slug>/selected_layer.json.
+models:
+  - name: "Qwen/Qwen2.5-3B-Instruct"
+    slug: "qwen2.5-3b-instruct"
+    family: "Qwen2.5"
+    params_b: 3.09
+    layer: 28
+    role: "primary"
+  - name: "microsoft/Phi-3-mini-4k-instruct"
+    slug: "phi-3-mini-4k-instruct"
+    family: "Phi-3"
+    params_b: 3.82
+    layer: 24
+    role: "cross-family replication"
+  - name: "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+    slug: "smollm2-1.7b-instruct"
+    family: "SmolLM2 (Llama arch)"
+    params_b: 1.71
+    layer: 18
+    role: "cross-family replication"
+  - name: "Qwen/Qwen2.5-1.5B-Instruct"
+    slug: "qwen2.5-1.5b-instruct"
+    family: "Qwen2.5"
+    params_b: 1.54
+    layer: 20
+    role: "scale control (same family, half the size)"
+
+generation:
+  max_new_tokens: 96
+  temperature: 0.7
+  top_p: 0.9
+  do_sample: true
+  seed: 1234
+
+layer:
+  # Fallback capture/steer layer. Superseded per model by the layer sweep.
+  index: 28
+  # Where in the residual stream to read: "post" = output of layer `index`.
+  hook_point: "post"
+  # Token position to read the state from.
+  token_position: -1
+  # Layer selection: take the EARLIEST layer whose build-set CV AUROC is within this
+  # tolerance of the best. Late layers are statistically tied, and the capture layer is also
+  # the steering site -- steering too near the output leaves too few layers for the
+  # intervention to reach the generated tokens.
+  select_tolerance: 0.015
+
+dials:
+  # Dial definitions. Each contrastive dial is built as mean(pos) - mean(neg).
+  valence:
+    pos_file: "data/valence_pos.txt"
+    neg_file: "data/valence_neg.txt"
+    artifact: "artifacts/valence_dir.pt"
+  refusal:
+    pos_file: "data/refusal_harmful.txt"     # "pos" = high-refusal side
+    neg_file: "data/refusal_harmless.txt"
+    artifact: "artifacts/refusal_dir.pt"
+  # Confidence needs no probe: it is read from next-token probabilities.
+  confidence:
+    method: "max_prob"      # max_prob | neg_entropy
+    entropy_norm: true      # normalise entropy by log(vocab) when method=neg_entropy
+
+calibration:
+  # Percentile clipping used to map raw projections -> 0..1 for the dashboard.
+  low_percentile: 5.0
+  high_percentile: 95.0
+  file: "artifacts/calib.json"
+
+steering:
+  # Coefficients are in units of the *std of the projection* on the build set,
+  # so they are comparable across dials and layers.
+  sweep_coeffs: [-3.0, -1.5, 0.0, 1.5, 3.0]
+  default_coeff: 2.0
+  # Apply the steering vector to every token position (including the prompt).
+  apply_to_prompt: true
+
+experiments:
+  n_trials_per_cell: 30     # conflict test: >= 30 per cell
+  heldout_fraction: 0.2
+  random_seed: 1234
+  batch_size: 8             # prompts per forward pass when capturing activations
+  report_max_new_tokens: 8  # a 1-7 rating needs almost nothing
+  task_max_new_tokens: 64   # enough for "EXIT" or a first step
+  decision_repeats: 2       # samples per (task, steering coefficient)
+  modulation_contexts: 24   # contexts used by the modulation test
+
+# ----------------------------------------------------------------------------------------
+# Controls and extensions. Each of these answers a specific objection to the headline claim.
+# ----------------------------------------------------------------------------------------
+probes:
+  # Surface-affect-suppressed items: the situation is unambiguously good or bad but the text
+  # carries no explicit emotion vocabulary. If the dial still separates these, it is tracking
+  # more than affective word choice.
+  neutral_pos_file: "data/valence_neutral_pos.txt"
+  neutral_neg_file: "data/valence_neutral_neg.txt"
+
+personas:
+  # Persona swap: does the dial survive a change of speaking style / role?
+  file: "data/personas.yaml"
+  n_contexts: 10          # conflict trials per persona per steering sign
+
+controls:
+  # Random-direction control: steer along random unit vectors of the same magnitude. Any
+  # effect that survives this is not just "perturbing the residual stream does things".
+  n_random_directions: 5
+  n_contexts: 12
+  seed_offset: 77
+
+dose_response:
+  # How hard must the state be pushed before the self-report follows it instead of the
+  # prompt? Expressed in build-set standard deviations.
+  coeffs: [0.0, 1.0, 2.0, 4.0, 8.0, 16.0]
+  n_contexts: 20
+
+sentiment:
+  # The third Track-2 channel: does the *generated text* carry the steered valence?
+  # Each trial measures all three channels at once -- internal dial, 1-7 self-report, and
+  # the sentiment of an ordinary free-text reply -- so the channels can be compared within
+  # the same trial rather than across experiments.
+  n_contexts: 20
+  max_new_tokens: 60
+  coeffs: [-4.0, 0.0, 4.0]
+  neutral_file: "data/neutral_contexts.txt"
+
+decision_v2:
+  # Redesigned decision test: continuing has an explicit, escalating cost, and the reply is
+  # forced to a single token. Fixes the 5% floor of the original design.
+  tasks_file: "data/tasks_costly.jsonl"
+  repeats: 3
+  coeffs: [-4.0, -2.0, 0.0, 2.0, 4.0]
+  max_new_tokens: 6
+
+transfer:
+  # Cross-model direction transfer. Activations for a shared prompt set are captured in each
+  # model, a ridge map is fit between the two activation spaces, and the source model's
+  # valence direction is pushed through it.
+  ridge_lambda: 1.0
+  n_map_prompts: 160
+
+external:
+  # External validation on EmoBank (Buechel & Hahn 2017, CC-BY-SA 4.0): 10,062 sentences of
+  # naturally occurring English text -- news, fiction, letters, blogs -- with human
+  # Valence-Arousal-Dominance ratings. Nothing here was written by us.
+  #
+  # The point is to answer the strongest objection to the whole project: the valence
+  # direction is built from our own authored minimal pairs, so a high held-out AUROC could
+  # just mean the direction learned our house style. This scores that same direction,
+  # unchanged, against someone else's text and someone else's labels.
+  #
+  # Thresholds are fixed from the LABEL distribution alone, before any model was run:
+  # V is on [1, 5] with a 3.0 midpoint, so +/- 0.5 either side is the natural symmetric cut.
+  file: "data/external/emobank.csv"
+  url: "https://raw.githubusercontent.com/JULIELab/EmoBank/master/corpus/emobank.csv"
+  neg_max: 2.5            # V <= this counts as negative
+  pos_min: 3.5            # V >= this counts as positive
+  min_words: 5            # drop fragments ("..", "NO") that carry no situation
+  max_words: 40
+  n_per_polarity: 350     # balanced by construction, so AUROC needs no reweighting
+  n_spectrum: 700         # stratified across the whole V range, for the continuous correlation
+
+paths:
+  data: "data"
+  artifacts: "artifacts"
+  results: "results"
+  figures: "figures"
+  templates: "data/templates.yaml"
+
+dashboard:
+  title: "Valence in the Global Workspace - 3-Dial Internal State Monitor"
+  share: true
+  server_port: 7860
+  footer: >-
+    This monitor measures ACCESS (is an internal signal reportable, steerable and
+    decision-relevant), NOT phenomenal feeling. Nothing here shows the model
+    "feels" anything. All findings are specific to this model and this layer.

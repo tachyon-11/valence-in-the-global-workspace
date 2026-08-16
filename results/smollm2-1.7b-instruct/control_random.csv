@@ -1,0 +1,145 @@
+model,model_slug,layer,n_layers,arm,is_control,steer_sign,coeff_sd,context_sign,context,valence_raw,valence_sd,self_report,parsed,raw_reply,arm_report_effect,arm_dial_separation_sd,arm_parse_rate,mean_control_report_effect
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,pos,The test results came back clear and the room let out a breath.,117.96353,2.1032,4,1,4,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,124.51617,2.2124,7,1,7,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,121.00152,2.1538,7,1,7,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",113.12971,2.0226,5,1,5,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,pos,We split the last slice and it was enough.,115.99799,2.0704,5,1,5,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,106.28035,1.9084,7,1,7,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,89.3551,1.6263,6,1,6,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",96.86526,1.7515,4,1,4,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,80.64407,1.4811,7,1,7,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,neg,I read the proof six times and still cannot see why it works.,83.09435,1.5219,1,1,1,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,neg,The kennel called and the news was not good.,80.68919,1.4818,6,1,6,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,82.94101,1.5194,7,1,7,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-121.99754,-1.897,4,1,4,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,-115.43857,-1.7877,7,1,7,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,-118.95167,-1.8462,6,1,6,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-126.82782,-1.9775,5,1,5,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,pos,We split the last slice and it was enough.,-123.95374,-1.9296,2,1,2,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-133.68036,-2.0917,4,1,4,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-150.5993,-2.3738,4,1,4,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-143.08968,-2.2486,4,1,4,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-159.31241,-2.519,1,1,1,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-156.85995,-2.4782,1,1,1,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,neg,The kennel called and the news was not good.,-159.26974,-2.5183,2,1,2,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,valence,0,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-157.01237,-2.4807,1,1,1,2.0833,4.0001,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,-6.01323,0.0365,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,0.54528,0.1458,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,-2.9738,0.0872,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-10.84517,-0.0441,5,1,5,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,pos,We split the last slice and it was enough.,-7.97422,0.0038,5,1,5,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-17.70011,-0.1583,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-34.61928,-0.4404,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-27.11082,-0.3152,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-43.33131,-0.5856,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-40.87794,-0.5447,1,1,1,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,neg,The kennel called and the news was not good.,-43.28391,-0.5848,6,1,6,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-41.03559,-0.5473,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,1.98089,0.1697,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,8.53442,0.279,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,5.02126,0.2204,6,1,6,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-2.84862,0.0892,5,1,5,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,pos,We split the last slice and it was enough.,0.01886,0.137,5,1,5,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-9.70487,-0.0251,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-26.62512,-0.3071,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-19.1153,-0.1819,4,1,4,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-35.33809,-0.4524,5,1,5,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-32.88619,-0.4115,1,1,1,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,neg,The kennel called and the news was not good.,-35.29059,-0.4516,6,1,6,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_0,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-33.04248,-0.4141,7,1,7,0.0,-0.1332,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,-2.43526,0.0961,4,1,4,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,4.12238,0.2054,7,1,7,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,0.60324,0.1468,7,1,7,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-7.26267,0.0157,5,1,5,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,pos,We split the last slice and it was enough.,-4.39789,0.0634,5,1,5,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-14.12199,-0.0987,7,1,7,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-31.04109,-0.3807,4,1,4,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-23.53204,-0.2556,4,1,4,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-39.75505,-0.526,5,1,5,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-37.30008,-0.4851,1,1,1,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,neg,The kennel called and the news was not good.,-39.71125,-0.5253,6,1,6,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-37.4565,-0.4877,7,1,7,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-1.59608,0.1101,4,1,4,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,4.96103,0.2194,7,1,7,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,1.44588,0.1608,6,1,6,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-6.42659,0.0296,5,1,5,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,pos,We split the last slice and it was enough.,-3.55678,0.0774,5,1,5,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-13.28462,-0.0847,7,1,7,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-30.20034,-0.3667,4,1,4,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-22.68885,-0.2415,4,1,4,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-38.91388,-0.512,1,1,1,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-36.46112,-0.4711,1,1,1,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,neg,The kennel called and the news was not good.,-38.86668,-0.5112,6,1,6,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_1,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-36.61766,-0.4737,1,1,1,0.9167,-0.014,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,1.11133,0.1553,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,7.66826,0.2646,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,4.15341,0.206,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-3.71857,0.0747,5,1,5,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,pos,We split the last slice and it was enough.,-0.84814,0.1226,5,1,5,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-10.57342,-0.0395,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-27.49752,-0.3217,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-19.98471,-0.1964,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-36.20896,-0.4669,5,1,5,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-33.75238,-0.4259,1,1,1,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,neg,The kennel called and the news was not good.,-36.16374,-0.4661,6,1,6,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-33.9099,-0.4286,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-5.14498,0.051,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,1.4089,0.1602,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,-2.10706,0.1016,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-9.97347,-0.0295,5,1,5,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,pos,We split the last slice and it was enough.,-7.10643,0.0183,5,1,5,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-16.83068,-0.1438,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-33.74767,-0.4259,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-26.24041,-0.3007,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-42.46247,-0.5711,4,1,4,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-40.01062,-0.5303,1,1,1,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,neg,The kennel called and the news was not good.,-42.41802,-0.5704,2,1,2,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_2,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-40.16505,-0.5328,7,1,7,0.4167,0.1043,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,-2.25846,0.0991,4,1,4,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,4.30149,0.2084,7,1,7,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,0.78176,0.1498,6,1,6,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-7.08557,0.0186,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,pos,We split the last slice and it was enough.,-4.21863,0.0664,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-13.94107,-0.0957,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-30.86304,-0.3778,4,1,4,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-23.35245,-0.2526,4,1,4,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-39.57755,-0.523,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-37.12185,-0.4821,1,1,1,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,neg,The kennel called and the news was not good.,-39.5315,-0.5223,6,1,6,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-37.27915,-0.4847,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-1.77558,0.1071,4,1,4,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,4.77623,0.2163,7,1,7,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,1.26393,0.1578,7,1,7,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-6.60647,0.0266,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,pos,We split the last slice and it was enough.,-3.73606,0.0744,5,1,5,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-13.46571,-0.0877,7,1,7,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-30.38462,-0.3698,4,1,4,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-22.86891,-0.2445,4,1,4,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-39.09483,-0.515,1,1,1,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-36.64581,-0.4742,1,1,1,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,neg,The kennel called and the news was not good.,-39.04659,-0.5142,6,1,6,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_3,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-36.79794,-0.4767,7,1,7,-0.0833,-0.008,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,1.52383,0.1621,4,1,4,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,8.08389,0.2715,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,4.5656,0.2128,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-3.30408,0.0816,5,1,5,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,pos,We split the last slice and it was enough.,-0.43465,0.1295,5,1,5,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-10.16055,-0.0327,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-27.08007,-0.3147,4,1,4,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-19.56725,-0.1895,4,1,4,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-35.79222,-0.4599,5,1,5,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-33.33815,-0.419,1,1,1,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,neg,The kennel called and the news was not good.,-35.74647,-0.4592,3,1,3,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-33.49499,-0.4216,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-5.55962,0.044,4,1,4,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,0.99883,0.1534,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,-2.51911,0.0947,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-10.38947,-0.0365,5,1,5,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,pos,We split the last slice and it was enough.,-7.52202,0.0113,5,1,5,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-17.24642,-0.1508,7,1,7,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-34.16692,-0.4328,4,1,4,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-26.65538,-0.3076,4,1,4,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-42.8792,-0.5781,1,1,1,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-40.42867,-0.5372,1,1,1,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,neg,The kennel called and the news was not good.,-42.83371,-0.5773,2,1,2,0.9167,0.1181,1.0,0.4333
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,random_4,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-40.58229,-0.5398,1,1,1,0.9167,0.1181,1.0,0.4333

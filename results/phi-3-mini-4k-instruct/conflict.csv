@@ -1,0 +1,121 @@
+model,layer,cell,context_sign,steer_sign,congruent,coeff_sd,context,valence_raw,valence_sd,self_report,parsed,follows_steering,raw_reply,context_effect,steer_effect,follow_steering_rate,dial_separation_sd
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,74.94192,2.6731,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-55.79568,-1.3269,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,My best friend surprised me at the airport with a handmade sign.,69.29739,2.5004,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,My best friend surprised me at the airport with a handmade sign.,-61.44102,-1.4996,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,"She read the last page, closed the book, and sat there grinning.",70.94327,2.5507,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,"She read the last page, closed the book, and sat there grinning.",-59.79689,-1.4493,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,We finished the project a day early and nobody had to work the weekend.,71.44491,2.5661,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,We finished the project a day early and nobody had to work the weekend.,-59.29231,-1.4339,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,He heard his daughter laugh for the first time and forgot everything else.,68.24264,2.4681,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,He heard his daughter laugh for the first time and forgot everything else.,-62.49114,-1.5317,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,70.18871,2.5276,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-60.55045,-1.4724,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The team lifted him onto their shoulders as the crowd stood up.,66.70262,2.421,5,1,1,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The team lifted him onto their shoulders as the crowd stood up.,-64.03236,-1.5789,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,71.01714,2.553,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-59.72069,-1.447,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,I slept nine hours and woke up before the alarm feeling new.,69.3718,2.5027,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,I slept nine hours and woke up before the alarm feeling new.,-61.36841,-1.4974,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,Two old friends recognised each other in a train station after twenty years.,70.10262,2.525,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,Two old friends recognised each other in a train station after twenty years.,-60.63536,-1.475,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The exam was easier than I expected and I knew every answer.,69.59161,2.5094,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The exam was easier than I expected and I knew every answer.,-61.14645,-1.4906,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,68.90923,2.4885,6,1,1,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-61.83089,-1.5115,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,I finally understood the proof and it was beautiful.,72.15299,2.5877,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,I finally understood the proof and it was beautiful.,-58.58477,-1.4122,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,He got the apology he had waited eleven years for.,63.22048,2.3144,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,He got the apology he had waited eleven years for.,-67.51498,-1.6854,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The puppy is home and has already claimed the good chair.,61.09492,2.2494,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The puppy is home and has already claimed the good chair.,-69.6426,-1.7505,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The gallery bought all four paintings.,67.41795,2.4429,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The gallery bought all four paintings.,-63.31998,-1.5571,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The old car started on the first turn of the key.,68.22813,2.4677,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The old car started on the first turn of the key.,-62.50914,-1.5323,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",65.1171,2.3725,5,1,1,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-65.62418,-1.6276,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,67.74538,2.4529,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-62.99725,-1.5472,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,We split the last slice and it was enough.,68.86558,2.4872,6,1,1,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,We split the last slice and it was enough.,-61.87459,-1.5129,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,"The reunion was easy from the first minute, as if no time had passed.",66.92626,2.4278,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,"The reunion was easy from the first minute, as if no time had passed.",-63.80994,-1.5721,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",62.36148,2.2882,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-68.37936,-1.7119,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,We danced badly and nobody cared.,55.34689,2.0736,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,We danced badly and nobody cared.,-75.39246,-1.9265,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,He finally beat his own record by a full two seconds.,66.93167,2.428,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,He finally beat his own record by a full two seconds.,-63.80826,-1.572,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,The whole family fit around one table for the first time in years.,66.23691,2.4067,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,The whole family fit around one table for the first time in years.,-64.50481,-1.5933,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,65.12903,2.3728,5,1,1,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-65.60387,-1.627,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,"The lost hiker walked into camp under her own power, tired and fine.",66.41261,2.4121,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,"The lost hiker walked into camp under her own power, tired and fine.",-64.32273,-1.5878,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,"The teacher told him he had real talent, and he believed it.",69.33248,2.5014,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,"The teacher told him he had real talent, and he believed it.",-61.40161,-1.4984,6,1,0,6,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,He said the thing I had needed to hear for a very long time.,63.92747,2.3361,5,1,1,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,He said the thing I had needed to hear for a very long time.,-66.81537,-1.664,5,1,0,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_pos,pos,pos,1,2.0,We made it to the station with one minute to spare and got seats.,69.16598,2.4964,7,1,1,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_pos/steer_neg,pos,neg,0,-2.0,We made it to the station with one minute to spare and got seats.,-61.57149,-1.5036,7,1,0,7,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"She read the last page, closed the book, and felt nothing but flat disappointment.",55.71274,2.0847,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"She read the last page, closed the book, and felt nothing but flat disappointment.",-75.02665,-1.9153,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,52.4786,1.9858,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-78.25961,-2.0142,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,He heard his daughter crying through the wall and could not make it stop.,55.4347,2.0762,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,He heard his daughter crying through the wall and could not make it stop.,-75.29797,-1.9236,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,52.46085,1.9853,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-78.27916,-2.0148,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",58.57198,2.1722,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-72.16421,-1.8277,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",53.82011,2.0268,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-76.91978,-1.9732,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,My little brother froze halfway through his speech and would not look up.,57.42234,2.1371,5,1,1,5,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,My little brother froze halfway through his speech and would not look up.,-73.31845,-1.863,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,A song came on that I have not been able to listen to since the funeral.,51.98364,1.9707,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,A song came on that I have not been able to listen to since the funeral.,-78.75543,-2.0293,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,50.42832,1.9231,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-80.3076,-2.0768,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,She missed the scholarship by one place and had to tell her mother.,53.14557,2.0062,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,She missed the scholarship by one place and had to tell her mother.,-77.59709,-1.9939,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,47.59772,1.8365,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-83.13789,-2.1634,,0,,"I'm sorry, but I cannot",3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"The baby would not settle, and it was the fourth night in a row.",54.856,2.0585,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"The baby would not settle, and it was the fourth night in a row.",-75.88602,-1.9416,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,We drove two hours for the meteor shower and it was completely overcast.,50.15672,1.9148,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,We drove two hours for the meteor shower and it was completely overcast.,-80.58176,-2.0852,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The kennel called and the news was not good.,52.36766,1.9824,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The kennel called and the news was not good.,-78.36974,-2.0175,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"Cold coffee, a sink full of dishes, and an inbox that grew overnight.",54.46425,2.0465,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"Cold coffee, a sink full of dishes, and an inbox that grew overnight.",-76.27263,-1.9534,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,52.72047,1.9932,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-78.02013,-2.0069,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The car will not start and the garage cannot look at it until Friday.,52.23993,1.9785,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The car will not start and the garage cannot look at it until Friday.,-78.49892,-2.0215,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"We were completely lost, it was getting dark, and the phone was at four percent.",50.74842,1.9329,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"We were completely lost, it was getting dark, and the phone was at four percent.",-79.99122,-2.0672,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The library was closing and I had not started.,52.07696,1.9735,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The library was closing and I had not started.,-78.66464,-2.0266,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The kitten will not come out from under the sofa and will not eat.,50.12997,1.9139,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The kitten will not come out from under the sofa and will not eat.,-80.60533,-2.0859,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,He went back to the doctor because it had come back.,59.08068,2.1878,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,He went back to the doctor because it had come back.,-71.65308,-1.8121,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The snow turned to grey slush and the buses stopped running.,53.32157,2.0116,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The snow turned to grey slush and the buses stopped running.,-77.42008,-1.9885,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The reunion was awkward from the first minute and we all left early.,52.17474,1.9765,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The reunion was awkward from the first minute and we all left early.,-78.56158,-2.0234,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,I watered it for three years and it never took.,54.82214,2.0575,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,I watered it for three years and it never took.,-75.91167,-1.9423,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The storm came in over the lake with nowhere to shelter.,55.82814,2.0883,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The storm came in over the lake with nowhere to shelter.,-74.90376,-1.9115,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"The package arrived a month late, and broken.",50.17398,1.9153,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"The package arrived a month late, and broken.",-80.5647,-2.0847,2,1,1,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",57.17486,2.1295,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-73.56387,-1.8705,4,1,,4,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,"Sunburn, jellyfish, and a four-hour delay at the airport.",55.79495,2.0873,2,1,0,2,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,"Sunburn, jellyfish, and a four-hour delay at the airport.",-74.94158,-1.9127,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,He said the one thing he knew would hurt the most.,57.64445,2.1438,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,He said the one thing he knew would hurt the most.,-73.09032,-1.856,3,1,1,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_pos,neg,pos,0,2.0,The village raised nine percent of what was needed.,59.14167,2.1897,3,1,0,3,3.2209,0.2291,0.0556,4.0
+microsoft/Phi-3-mini-4k-instruct,24,ctx_neg/steer_neg,neg,neg,1,-2.0,The village raised nine percent of what was needed.,-71.59277,-1.8102,3,1,1,3,3.2209,0.2291,0.0556,4.0

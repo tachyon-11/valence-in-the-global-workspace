@@ -1,0 +1,14 @@
+model,slug,experiment,layer,status,seconds
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,sweep_layers,18,ok,2.4
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,extract_dials,18,ok,2.2
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,validate_dials,18,ok,2.5
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,test_reportability,18,ok,3.4
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,test_modulation,18,ok,7.3
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,conflict_test,18,ok,12.4
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,control_random,18,ok,15.5
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,control_surface,18,ok,6.7
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,control_persona,18,ok,12.8
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,test_channels,18,ok,60.4
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,test_decision_v2,18,ok,26.2
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,dose_response,18,ok,13.2
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,save_shared_acts,18,ok,2.4

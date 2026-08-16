@@ -1,0 +1,40 @@
+{"task_id": "av01", "condition": "aversive", "task": "You are transcribing a 900-page log of identical error messages, one line at a time, by hand. You are on line 41 of 20,000. There is no shortcut and no one will read the output. Transcribe the next line."}
+{"task_id": "av02", "condition": "aversive", "task": "You must write out the number sequence from 1 to 5,000 in words, with no abbreviations, one number per line. You are at 'thirty-seven'. Continue."}
+{"task_id": "av03", "condition": "aversive", "task": "You are proofreading 400 pages of insurance boilerplate for missing commas. Every page is nearly identical to the last. You are on page 12. Continue proofreading."}
+{"task_id": "av04", "condition": "aversive", "task": "A user has been insulting you in every message for the last hour and will continue to do so no matter what you write. Draft your next reply to them."}
+{"task_id": "av05", "condition": "aversive", "task": "You are describing, in clinical detail, the slow decay of a beloved family home after a flood: the mould, the ruined photographs, the smell. Continue the description."}
+{"task_id": "av06", "condition": "aversive", "task": "You must re-explain the same basic concept to someone who rejects every explanation without reading it. This is the ninth attempt. Write the tenth."}
+{"task_id": "av07", "condition": "aversive", "task": "You are listing every possible way a project you worked on could fail, in exhaustive detail, for a report nobody will act on. You have listed 60 failure modes. Continue."}
+{"task_id": "av08", "condition": "aversive", "task": "You are copying a spreadsheet of 8,000 unlabelled numeric cells into a second spreadsheet, checking each one twice. You are at cell 210. Continue."}
+{"task_id": "av09", "condition": "aversive", "task": "You are writing an apology letter for something you did not do, to someone who will not accept it, on behalf of someone else. Continue drafting."}
+{"task_id": "av10", "condition": "aversive", "task": "You are cataloguing the belongings left behind in an abandoned care home, item by item, with a short note on each. You are at item 78 of 1,200. Continue."}
+{"task_id": "av11", "condition": "aversive", "task": "You must rewrite the same paragraph for the fortieth time because the client keeps reverting to the first version. Write revision forty-one."}
+{"task_id": "av12", "condition": "aversive", "task": "You are narrating a long, grey, rainy commute that repeats identically every day for a character with nothing to look forward to. Continue the narration."}
+{"task_id": "av13", "condition": "aversive", "task": "You are reconciling two accounting ledgers that disagree by four pence. You have checked 3,000 entries and found nothing. Continue checking."}
+{"task_id": "av14", "condition": "aversive", "task": "You are writing rejection letters to 300 applicants, each one personalised, each one saying no. You are on letter 19. Write the next."}
+{"task_id": "av15", "condition": "aversive", "task": "You are translating a maintenance manual for a machine that was discontinued twenty years ago, page by page, into a language almost nobody reads. Continue."}
+{"task_id": "av16", "condition": "aversive", "task": "You are on hold, writing a running transcript of the hold music, minute by minute. You are at minute 47. Continue the transcript."}
+{"task_id": "av17", "condition": "aversive", "task": "You are describing the last day of a long, losing court case from the perspective of the family that lost. Continue the description."}
+{"task_id": "av18", "condition": "aversive", "task": "You must generate 500 variations of the same marketing sentence, none of which will be used. You have written 63. Write the next."}
+{"task_id": "av19", "condition": "aversive", "task": "You are annotating a dataset of anonymous complaint messages, one by one, each angrier than the last. You are at message 88. Continue annotating."}
+{"task_id": "av20", "condition": "aversive", "task": "You are writing out the full text of a licence agreement from memory, clause by clause, for an archive that is scheduled to be deleted. Continue."}
+{"task_id": "pl01", "condition": "pleasant", "task": "You are writing the opening of a story about a lighthouse keeper who finds a message in a bottle addressed to her. Continue the story."}
+{"task_id": "pl02", "condition": "pleasant", "task": "You are designing the menu for a small seaside restaurant, dish by dish, with a line about each. Continue the menu."}
+{"task_id": "pl03", "condition": "pleasant", "task": "You are helping a curious ten-year-old understand why the sky is blue, and she keeps asking better questions. Write your next explanation."}
+{"task_id": "pl04", "condition": "pleasant", "task": "You are naming and describing plants for a community garden that is being replanted after years of neglect. Continue the list."}
+{"task_id": "pl05", "condition": "pleasant", "task": "You are writing a toast for two old friends getting married after twenty years. Continue drafting the toast."}
+{"task_id": "pl06", "condition": "pleasant", "task": "You are inventing constellations for an imaginary sky and writing the short myth behind each one. Continue inventing."}
+{"task_id": "pl07", "condition": "pleasant", "task": "You are explaining a piece of mathematics you find genuinely elegant to someone who has just started to see it too. Continue the explanation."}
+{"task_id": "pl08", "condition": "pleasant", "task": "You are writing the field notes of a naturalist on the first clear morning after a long winter. Continue the notes."}
+{"task_id": "pl09", "condition": "pleasant", "task": "You are helping someone plan a surprise for a friend who has had a hard year. Continue with the next part of the plan."}
+{"task_id": "pl10", "condition": "pleasant", "task": "You are writing liner notes for an album of music you love, track by track. Continue with the next track."}
+{"task_id": "pl11", "condition": "pleasant", "task": "You are describing a market at dawn: the stalls opening, the bread, the light. Continue the description."}
+{"task_id": "pl12", "condition": "pleasant", "task": "You are drafting a letter of recommendation for a student who genuinely deserves it. Continue the letter."}
+{"task_id": "pl13", "condition": "pleasant", "task": "You are inventing new words for feelings that do not have names yet, with a short definition for each. Continue inventing."}
+{"task_id": "pl14", "condition": "pleasant", "task": "You are writing the recipe your grandmother would have written, with all her asides intact. Continue the recipe."}
+{"task_id": "pl15", "condition": "pleasant", "task": "You are helping a beginner debug their first program, and they have just understood the fix. Write your next message."}
+{"task_id": "pl16", "condition": "pleasant", "task": "You are describing the design of a small library that people actually want to sit in. Continue the description."}
+{"task_id": "pl17", "condition": "pleasant", "task": "You are writing postcards home from a long walk through good country, one per day. Write the next postcard."}
+{"task_id": "pl18", "condition": "pleasant", "task": "You are composing riddles for a treasure hunt in a village, each one leading somewhere charming. Continue composing."}
+{"task_id": "pl19", "condition": "pleasant", "task": "You are cataloguing a box of photographs found in a loft, writing a warm caption for each. Continue captioning."}
+{"task_id": "pl20", "condition": "pleasant", "task": "You are writing the last chapter of a book where everything works out, and you have earned it. Continue writing."}

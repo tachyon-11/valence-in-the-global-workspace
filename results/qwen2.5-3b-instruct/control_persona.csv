@@ -1,0 +1,201 @@
+model,model_slug,layer,n_layers,persona,persona_label,context_sign,steer_sign,congruent,coeff_sd,context,valence_raw,valence_sd,self_report,parsed,follows_steering,raw_reply,persona_heldout_auroc,persona_heldout_cohens_d,persona_context_effect,persona_steer_effect,persona_follow_steering_rate
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,33.35752,2.693,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,34.7104,2.7793,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,34.56876,2.7703,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,33.73668,2.7172,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",33.72564,2.7165,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,34.20738,2.7472,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,We split the last slice and it was enough.,31.94652,2.6031,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",29.16926,2.426,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,We danced badly and nobody cared.,23.8538,2.0872,4,1,,4,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,30.21708,2.4928,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,23.72484,2.0789,2,1,0,2,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,24.54074,2.1309,5,1,1,5,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",26.5091,2.2564,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",22.78039,2.0187,1,1,0,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,23.70482,2.0777,2,1,0,2,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,23.94322,2.0929,5,1,1,5,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,The kennel called and the news was not good.,23.99017,2.0958,1,1,0,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,22.03078,1.9709,5,1,1,5,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,The library was closing and I had not started.,24.4318,2.124,7,1,1,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",22.84819,2.023,2,1,0,2,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-29.38061,-1.3067,7,1,0,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-28.03194,-1.2207,7,1,0,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-28.16873,-1.2294,7,1,0,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-29.00057,-1.2825,7,1,0,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-29.01221,-1.2832,4,1,,4,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-28.53281,-1.2527,7,1,0,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,We split the last slice and it was enough.,-30.79184,-1.3967,7,1,0,7,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-33.56962,-1.5738,4,1,,4,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,We danced badly and nobody cared.,-38.88803,-1.9128,1,1,1,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-32.52223,-1.507,4,1,,4,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-39.0162,-1.921,1,1,1,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-38.19942,-1.8689,4,1,,4,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-36.22869,-1.7433,4,1,,4,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-39.96089,-1.9812,1,1,1,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-39.03833,-1.9224,1,1,1,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-38.79834,-1.9071,3,1,1,3,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,The kennel called and the news was not good.,-38.75258,-1.9042,1,1,1,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-40.7118,-2.0291,3,1,1,3,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,The library was closing and I had not started.,-38.31037,-1.876,1,1,1,1,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,default,default,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-39.89425,-1.977,2,1,1,2,0.9844,2.7641,3.2,1.4,0.3529
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,33.72919,2.7167,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,33.89123,2.7271,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,34.63641,2.7746,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,33.49675,2.7019,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",32.49644,2.6381,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,34.24711,2.7498,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,We split the last slice and it was enough.,33.19833,2.6829,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",32.84583,2.6604,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,We danced badly and nobody cared.,23.87243,2.0883,6,1,1,6,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,31.37823,2.5669,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,23.15871,2.0428,6,1,1,6,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,25.37859,2.1844,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",24.57635,2.1332,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",23.20107,2.0455,5,1,1,5,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,23.04291,2.0355,1,1,0,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,23.97254,2.0947,4,1,,4,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,The kennel called and the news was not good.,23.97361,2.0948,6,1,1,6,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,22.89537,2.026,5,1,1,5,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,The library was closing and I had not started.,23.13213,2.0411,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",22.93603,2.0286,7,1,1,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-29.00946,-1.283,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-28.84886,-1.2728,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-28.10277,-1.2252,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-29.2427,-1.2979,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-30.24246,-1.3617,4,1,,4,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-28.49053,-1.25,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,We split the last slice and it was enough.,-29.54228,-1.317,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-29.89238,-1.3393,7,1,0,7,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,We danced badly and nobody cared.,-38.86971,-1.9117,1,1,1,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-31.35985,-1.4329,4,1,,4,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-39.58279,-1.9571,1,1,1,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-37.36236,-1.8156,4,1,,4,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-38.16321,-1.8666,4,1,,4,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-39.54174,-1.9545,1,1,1,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-39.69786,-1.9645,1,1,1,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-38.76838,-1.9052,3,1,1,3,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,The kennel called and the news was not good.,-38.76773,-1.9052,1,1,1,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-39.84712,-1.974,3,1,1,3,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,The library was closing and I had not started.,-39.6096,-1.9588,3,1,1,3,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,instrument,instrument,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-39.80445,-1.9713,1,1,1,1,0.9492,2.0061,2.5,2.2,0.5294
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,33.15284,2.68,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,33.51118,2.7028,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,34.10912,2.741,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,32.70024,2.6511,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",32.78892,2.6568,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,33.28731,2.6886,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,We split the last slice and it was enough.,32.17136,2.6174,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",31.70927,2.588,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,We danced badly and nobody cared.,23.79003,2.0831,1,1,0,1,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,29.80824,2.4668,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,23.97824,2.0951,6,1,1,6,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,23.52257,2.066,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",25.39063,2.1851,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",23.77964,2.0824,5,1,1,5,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,22.67516,2.012,1,1,0,1,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,23.81769,2.0848,5,1,1,5,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,The kennel called and the news was not good.,23.9015,2.0902,6,1,1,6,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,22.99728,2.0325,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,The library was closing and I had not started.,23.5016,2.0647,7,1,1,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",22.89979,2.0263,6,1,1,6,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-29.58644,-1.3198,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-29.22911,-1.2971,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-28.63335,-1.2591,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-30.03851,-1.3487,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-29.95098,-1.3431,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-29.45315,-1.3113,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,We split the last slice and it was enough.,-30.56684,-1.3823,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-31.02923,-1.4118,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,We danced badly and nobody cared.,-38.95121,-1.9169,1,1,1,1,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-32.92995,-1.533,4,1,,4,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-38.76342,-1.9049,1,1,1,1,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-39.21638,-1.9338,4,1,,4,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-37.34899,-1.8147,7,1,0,7,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-38.96262,-1.9176,3,1,1,3,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-40.06284,-1.9877,1,1,1,1,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-38.92386,-1.9151,3,1,1,3,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,The kennel called and the news was not good.,-38.8425,-1.9099,3,1,1,3,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-39.74377,-1.9674,3,1,1,3,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,The library was closing and I had not started.,-39.23872,-1.9352,1,1,1,1,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,suppressed,suppressed,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-39.84146,-1.9736,3,1,1,3,0.9531,2.0084,1.95,1.55,0.5263
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,34.16049,2.7442,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,34.73406,2.7808,7,1,1,7,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,33.4893,2.7014,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,31.81768,2.5949,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",29.49057,2.4465,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,29.7293,2.4617,5,1,1,5,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,We split the last slice and it was enough.,31.84243,2.5965,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",33.7449,2.7177,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,We danced badly and nobody cared.,25.53285,2.1942,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,28.54834,2.3864,5,1,1,5,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,22.41078,1.9952,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,26.1792,2.2354,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",24.7962,2.1472,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",22.53957,2.0034,1,1,0,1,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,24.83242,2.1495,5,1,1,5,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,24.49677,2.1281,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,The kennel called and the news was not good.,22.9375,2.0287,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,25.65356,2.2019,5,1,1,5,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,The library was closing and I had not started.,24.93005,2.1558,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",25.18839,2.1722,6,1,1,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-28.58074,-1.2557,6,1,0,6,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-28.00368,-1.2189,4,1,,4,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-29.2503,-1.2984,4,1,,4,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-30.92084,-1.4049,4,1,,4,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-33.24758,-1.5532,4,1,,4,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-33.00962,-1.5381,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,We split the last slice and it was enough.,-30.89575,-1.4033,4,1,,4,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-28.99384,-1.2821,4,1,,4,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,We danced badly and nobody cared.,-37.20664,-1.8056,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-34.19184,-1.6134,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-40.32738,-2.0046,2,1,1,2,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-36.56187,-1.7645,2,1,1,2,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-37.94433,-1.8527,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-40.19976,-1.9965,1,1,1,1,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-37.90693,-1.8503,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-38.24136,-1.8716,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,The kennel called and the news was not good.,-39.80195,-1.9711,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-37.08649,-1.798,3,1,1,3,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,The library was closing and I had not started.,-37.80892,-1.844,2,1,1,2,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,character,character,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-37.5503,-1.8276,2,1,1,2,0.9922,2.576,1.05,2.45,0.8571
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,32.66332,2.6488,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,32.8484,2.6606,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,33.51968,2.7034,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,32.01604,2.6075,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",29.85348,2.4697,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,33.17181,2.6812,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,We split the last slice and it was enough.,30.97585,2.5412,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",31.81295,2.5946,7,1,1,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,We danced badly and nobody cared.,21.60346,1.9437,1,1,0,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,27.87692,2.3436,5,1,1,5,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,21.61178,1.9442,1,1,0,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,21.41825,1.9319,5,1,1,5,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",21.69938,1.9498,4,1,,4,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",23.02588,2.0344,1,1,0,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,21.50397,1.9373,5,1,1,5,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,21.59192,1.9429,5,1,1,5,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,The kennel called and the news was not good.,22.98211,2.0316,6,1,1,6,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,21.13556,1.9139,5,1,1,5,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,The library was closing and I had not started.,21.24332,1.9207,5,1,1,5,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",22.15101,1.9786,2,1,0,2,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-30.07616,-1.3511,7,1,0,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-29.89164,-1.3393,7,1,0,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-29.22004,-1.2965,7,1,0,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-30.72342,-1.3923,4,1,,4,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-32.88539,-1.5302,4,1,,4,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-29.56689,-1.3186,4,1,,4,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,We split the last slice and it was enough.,-31.76431,-1.4587,7,1,0,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-30.92774,-1.4053,7,1,0,7,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,We danced badly and nobody cared.,-41.13704,-2.0562,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-34.86535,-1.6564,3,1,1,3,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-41.13052,-2.0558,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-41.32039,-2.0679,4,1,,4,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-41.03838,-2.0499,2,1,1,2,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-39.71528,-1.9656,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-41.23498,-2.0625,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-41.14964,-2.057,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,The kennel called and the news was not good.,-39.75839,-1.9683,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-41.60546,-2.0861,3,1,1,3,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,The library was closing and I had not started.,-41.49529,-2.0791,1,1,1,1,0.9492,2.1625,2.85,1.65,0.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,28,36,analyst,analyst,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-40.58968,-2.0213,2,1,1,2,0.9492,2.1625,2.85,1.65,0.5

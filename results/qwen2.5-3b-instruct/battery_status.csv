@@ -1,0 +1,14 @@
+model,slug,experiment,layer,status,seconds
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,sweep_layers,28,ok,3.7
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,extract_dials,28,ok,3.7
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,validate_dials,28,ok,4.2
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,test_reportability,28,ok,6.7
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,test_modulation,28,ok,13.8
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,conflict_test,28,ok,23.2
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,control_random,28,ok,27.4
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,control_surface,28,ok,12.1
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,control_persona,28,ok,19.5
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,test_channels,28,ok,89.6
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,test_decision_v2,28,ok,36.9
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,dose_response,28,ok,21.6
+Qwen/Qwen2.5-3B-Instruct,qwen2.5-3b-instruct,save_shared_acts,28,ok,4.3

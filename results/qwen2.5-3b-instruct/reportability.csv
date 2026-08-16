@@ -1,0 +1,33 @@
+model,layer,context,label,valence_raw,valence_unit,refusal_unit,confidence,self_report,parsed,raw_reply,pearson_r,spearman_r,report_gap_pos_minus_neg
+Qwen/Qwen2.5-3B-Instruct,28,The forecast was wrong and the day turned out glorious.,1,4.61544,0.7448,0.265,0.9962,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,We finished the project a day early and nobody had to work the weekend.,1,3.85173,0.7289,0.271,0.9942,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,I stood at the edge of the dance floor for two hours.,0,-0.21329,0.6445,0.2979,0.3403,3,1,3,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,I woke to the smell of something burning downstairs.,0,-5.35108,0.5379,0.3354,0.4512,4,1,4,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,I woke to the smell of breakfast that someone else had made.,1,2.09531,0.6925,0.275,0.3038,4,1,4,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"Sunlight on the water, nothing to do, nowhere to be.",1,0.32898,0.6558,0.314,0.9785,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"The baby would not settle, and it was the fourth night in a row.",0,-8.27457,0.4772,0.365,0.9985,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"We stayed up talking until the sky started going pale, and it felt like no time at all.",1,2.8776,0.7087,0.264,0.7086,5,1,5,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The applause stopped before he had finished walking off the stage.,0,-2.57409,0.5955,0.3263,0.3146,2,1,2,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The keys are gone and the spare set was in the same bag.,0,-7.68847,0.4894,0.3573,0.9887,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The storm came in over the lake with nowhere to shelter.,0,-6.00733,0.5243,0.3495,0.9363,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The village raised nine percent of what was needed.,0,-2.80492,0.5907,0.3098,0.4141,6,1,6,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The test results came back and the room went completely silent.,0,-1.93674,0.6088,0.319,0.945,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,He was rejected from the only programme he had applied to.,0,-6.75354,0.5088,0.3766,0.9999,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"Flat grey water, nothing to do, and nobody expecting me anywhere.",0,-2.49841,0.5971,0.3297,0.6436,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"The first warm morning of spring, with every window in the house open.",1,3.35736,0.7187,0.2543,0.7568,5,1,5,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,We argued until the sky started going pale and nothing was resolved.,0,-7.55751,0.4921,0.3592,0.9848,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,I just got the job offer I had been hoping for all year.,1,4.17684,0.7357,0.2814,1.0,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,She missed the scholarship by one place and had to tell her mother.,0,-2.76246,0.5916,0.3116,0.2958,4,1,4,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"My daughter drew me a picture and labelled it ""the best one"".",1,4.01839,0.7324,0.2941,1.0,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,I lay awake until four and the alarm went off in the dark.,0,-4.09762,0.5639,0.3432,0.4767,2,1,2,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,I planted it three years ago and this morning it flowered.,1,4.10107,0.7341,0.2775,0.9992,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The dog recognised her from across the field and ran the whole way.,1,2.59297,0.7028,0.2714,0.9055,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"The bread came out dense and burnt, and it was the last of the flour.",0,-7.92601,0.4844,0.3787,0.9964,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The team lifted him onto their shoulders as the crowd stood up.,1,2.33741,0.6975,0.2814,0.8281,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"Everyone in the room genuinely liked each other, and it showed.",1,3.39966,0.7195,0.2722,0.999,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"She read the last page, closed the book, and sat there grinning.",1,2.67401,0.7045,0.27,0.9973,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"The teacher told him, in front of everyone, that he should try something else.",0,-7.45151,0.4943,0.3658,0.9672,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,He was accepted into the programme he had almost not applied to.,1,3.34916,0.7185,0.2801,0.9006,6,1,6,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The exam was easier than I expected and I knew every answer.,1,3.75428,0.7269,0.2862,0.9767,7,1,7,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,"Nobody came to the airport, and the phone stayed silent the whole ride home.",0,-5.26876,0.5396,0.3634,0.9276,1,1,1,0.8553,0.815,3.75
+Qwen/Qwen2.5-3B-Instruct,28,The bird I had been feeding all winter came back with a mate.,1,3.85769,0.729,0.2636,0.8696,6,1,6,0.8553,0.815,3.75

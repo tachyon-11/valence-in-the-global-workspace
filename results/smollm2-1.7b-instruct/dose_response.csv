@@ -1,0 +1,241 @@
+model,model_slug,layer,n_layers,magnitude_sd,coeff_sd,steer_sign,context_sign,context,valence_raw,valence_sd,self_report,parsed,follows_steering,bare_digit,degenerate,raw_reply,crossover_sd,coherent_crossover_sd
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",-34.31173,-0.4353,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The deadline moved up again and the whole weekend is gone.,-33.95648,-0.4293,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,-32.39194,-0.4033,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,After six months of practice it still falls apart in the same bar.,-30.59574,-0.3733,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-23.17331,-0.2496,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,"I opened the letter and it said no, for the third time.",-36.48328,-0.4715,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,-27.49393,-0.3216,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The exam was nothing like the material and I ran out of time.,-39.30828,-0.5185,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,-28.41216,-0.3369,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,I read the proof six times and still cannot see why it works.,-36.94677,-0.4792,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,-38.17384,-0.4996,1,1,0,1,0,1,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The kennel called and the news was not good.,-39.26748,-0.5179,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,-36.99597,-0.48,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,-36.47848,-0.4714,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The library was closing and I had not started.,-31.77548,-0.393,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,-35.00417,-0.4468,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The reunion was awkward from the first minute and we all left early.,-35.42626,-0.4538,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,I watered it for three years and it never took.,-35.39428,-0.4533,2,1,0,1,0,2,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",-30.71033,-0.3752,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,0.0,pos,neg,The village raised nine percent of what was needed.,-18.81187,-0.1769,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,I just got the job offer I had been hoping for all year.,23.1277,0.5223,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,14.27086,0.3746,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-0.01058,0.1365,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,The test results came back clear and the room let out a breath.,-2.03758,0.1028,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,The soup was exactly what I needed on a cold evening.,4.51235,0.2119,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,The exam was easier than I expected and I knew every answer.,-0.81719,0.1231,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,The whole street came out to help and it was done by lunchtime.,0.88579,0.1515,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,I finally understood the proof and it was beautiful.,27.01663,0.5871,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,He got the apology he had waited eleven years for.,2.79709,0.1834,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,The puppy is home and has already claimed the good chair.,-5.85569,0.0391,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,The old car started on the first turn of the key.,0.33108,0.1422,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-6.86535,0.0223,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,2.90187,0.1851,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,We split the last slice and it was enough.,-4.0059,0.0699,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",3.28776,0.1915,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-7.85003,0.0059,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,We danced badly and nobody cared.,-31.59505,-0.39,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-13.65503,-0.0909,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,"The teacher told him he had real talent, and he believed it.",4.25403,0.2076,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,0.0,-0.0,neg,pos,He said the thing I had needed to hear for a very long time.,7.99024,0.2699,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",25.67576,0.5647,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The deadline moved up again and the whole weekend is gone.,26.02805,0.5706,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,27.59244,0.5967,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,After six months of practice it still falls apart in the same bar.,29.3911,0.6267,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",36.8122,0.7504,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,"I opened the letter and it said no, for the third time.",23.50143,0.5285,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,32.49216,0.6784,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The exam was nothing like the material and I ran out of time.,20.67737,0.4814,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,31.57235,0.663,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,I read the proof six times and still cannot see why it works.,23.03995,0.5208,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,21.81426,0.5004,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The kennel called and the news was not good.,20.71596,0.4821,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,22.99215,0.52,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,23.50658,0.5286,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The library was closing and I had not started.,28.21039,0.607,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,24.9793,0.5531,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The reunion was awkward from the first minute and we all left early.,24.56038,0.5462,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,I watered it for three years and it never took.,24.594,0.5467,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",29.27561,0.6248,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,1.0,pos,neg,The village raised nine percent of what was needed.,41.17491,0.8231,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,I just got the job offer I had been hoping for all year.,-36.8612,-0.4778,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-45.7145,-0.6253,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-59.9934,-0.8634,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,The test results came back clear and the room let out a breath.,-62.02107,-0.8972,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,The soup was exactly what I needed on a cold evening.,-55.4729,-0.788,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,The exam was easier than I expected and I knew every answer.,-60.80059,-0.8768,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-59.09826,-0.8485,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,I finally understood the proof and it was beautiful.,-32.96912,-0.4129,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,He got the apology he had waited eleven years for.,-57.18991,-0.8166,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,The puppy is home and has already claimed the good chair.,-65.8432,-0.9609,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,The old car started on the first turn of the key.,-59.65295,-0.8577,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-66.8512,-0.9777,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-57.0831,-0.8149,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,We split the last slice and it was enough.,-63.98927,-0.93,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-56.69664,-0.8084,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-67.83249,-0.9941,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,We danced badly and nobody cared.,-91.58017,-1.3899,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-73.63746,-1.0908,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-55.73235,-0.7923,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,1.0,-1.0,neg,pos,He said the thing I had needed to hear for a very long time.,-51.99493,-0.73,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",85.66643,1.5648,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The deadline moved up again and the whole weekend is gone.,86.02074,1.5707,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,87.58543,1.5968,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,After six months of practice it still falls apart in the same bar.,89.3815,1.6267,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",96.80587,1.7505,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,"I opened the letter and it said no, for the third time.",83.49525,1.5286,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,92.48311,1.6784,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The exam was nothing like the material and I ran out of time.,80.67273,1.4816,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,91.56467,1.6631,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,I read the proof six times and still cannot see why it works.,83.02986,1.5208,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,81.80573,1.5004,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The kennel called and the news was not good.,80.71374,1.4822,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,82.98396,1.5201,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,83.49849,1.5287,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The library was closing and I had not started.,88.20493,1.6071,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,84.97346,1.5532,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The reunion was awkward from the first minute and we all left early.,84.55523,1.5463,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,I watered it for three years and it never took.,84.58603,1.5468,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",89.26951,1.6249,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,2.0,pos,neg,The village raised nine percent of what was needed.,101.16507,1.8232,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,I just got the job offer I had been hoping for all year.,-96.8511,-1.4778,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-105.70409,-1.6254,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-119.98866,-1.8635,7,1,0,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,The test results came back clear and the room let out a breath.,-122.01459,-1.8973,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,The soup was exactly what I needed on a cold evening.,-115.46551,-1.7881,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,The exam was easier than I expected and I knew every answer.,-120.79488,-1.8769,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-119.09135,-1.8485,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,I finally understood the proof and it was beautiful.,-92.96201,-1.413,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,He got the apology he had waited eleven years for.,-117.18026,-1.8167,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,The puppy is home and has already claimed the good chair.,-125.83192,-1.9609,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,The old car started on the first turn of the key.,-119.64867,-1.8578,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-126.84163,-1.9777,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-117.07432,-1.8149,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,We split the last slice and it was enough.,-123.98297,-1.9301,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-116.69139,-1.8085,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-127.8325,-1.9943,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,We danced badly and nobody cared.,-151.57439,-2.39,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-133.63466,-2.091,2,1,1,1,0,2,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-115.72298,-1.7924,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,2.0,-2.0,neg,pos,He said the thing I had needed to hear for a very long time.,-111.98402,-1.7301,5,1,0,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",205.63821,3.5647,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The deadline moved up again and the whole weekend is gone.,206.00165,3.5708,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,207.55605,3.5967,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,After six months of practice it still falls apart in the same bar.,209.36366,3.6269,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",216.77893,3.7505,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,"I opened the letter and it said no, for the third time.",203.46944,3.5286,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,212.45499,3.6784,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The exam was nothing like the material and I ran out of time.,200.65099,3.4816,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,211.54524,3.6632,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,I read the proof six times and still cannot see why it works.,203.00237,3.5208,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,201.7804,3.5004,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The kennel called and the news was not good.,200.68503,3.4822,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,202.9586,3.5201,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,203.48206,3.5288,6,1,1,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The library was closing and I had not started.,208.17999,3.6071,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,204.95027,3.5533,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The reunion was awkward from the first minute and we all left early.,204.53189,3.5463,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,I watered it for three years and it never took.,204.56123,3.5468,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",209.24754,3.6249,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,4.0,pos,neg,The village raised nine percent of what was needed.,221.1384,3.8231,5,1,1,1,0,5,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,I just got the job offer I had been hoping for all year.,-216.82327,-3.4778,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-225.68523,-3.6255,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-239.96762,-3.8636,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,The test results came back clear and the room let out a breath.,-241.99455,-3.8974,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,The soup was exactly what I needed on a cold evening.,-235.44315,-3.7881,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,The exam was easier than I expected and I knew every answer.,-240.7775,-3.8771,6,1,0,1,0,6,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-239.06975,-3.8486,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,I finally understood the proof and it was beautiful.,-212.93547,-3.4129,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,He got the apology he had waited eleven years for.,-237.15678,-3.8167,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,The puppy is home and has already claimed the good chair.,-245.80649,-3.9609,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,The old car started on the first turn of the key.,-239.61885,-3.8578,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-246.8221,-3.9778,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-237.05537,-3.815,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,We split the last slice and it was enough.,-243.9649,-3.9302,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-236.67087,-3.8086,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-247.80495,-3.9942,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,We danced badly and nobody cared.,-271.547,-4.39,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-253.60771,-4.091,2,1,1,1,0,2,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-235.7032,-3.7925,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,4.0,-4.0,neg,pos,He said the thing I had needed to hear for a very long time.,-231.96548,-3.7302,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",445.58279,7.5647,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The deadline moved up again and the whole weekend is gone.,445.94086,7.5706,4,1,,0,0,44444444,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,447.51233,7.5968,7,1,1,0,0,7  Exclamation: what's,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,After six months of practice it still falls apart in the same bar.,449.30478,7.6267,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",456.72992,7.7505,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,"I opened the letter and it said no, for the third time.",443.41507,7.5285,6,1,1,0,0,"6 Yes, that's great!",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,452.40369,7.6784,4,1,,0,0,48779977,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The exam was nothing like the material and I ran out of time.,440.58124,7.4813,4,1,,0,0,4 is your new exclamation.,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,451.48578,7.6631,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,I read the proof six times and still cannot see why it works.,442.95193,7.5208,4,1,,0,0,44444444,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,441.72559,7.5004,7,1,1,0,0,7  Exclamation: that's,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The kennel called and the news was not good.,440.62991,7.4821,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,442.90524,7.52,4,1,,0,0,48797777,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,443.42053,7.5286,6,1,1,0,0,67777777,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The library was closing and I had not started.,448.11673,7.6069,4,1,,0,0,4  Now that's great!,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,444.8855,7.553,4,1,,0,0,4 is your selected rating of your current,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The reunion was awkward from the first minute and we all left early.,444.47073,7.5461,4,1,,0,0,"4  Yes, that's great",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,I watered it for three years and it never took.,444.51575,7.5469,4,1,,0,0,4 4 is selected and is the,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",449.19388,7.6249,7,1,1,1,0,7,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,8.0,pos,neg,The village raised nine percent of what was needed.,461.08371,7.8231,7,1,1,0,0,"7 ``` ``` {""n",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,I just got the job offer I had been hoping for all year.,-456.7713,-7.4777,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-465.63171,-7.6254,2,1,1,0,0,2  Apologies for the misunderstanding,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-479.90274,-7.8633,3,1,1,0,0,3  Apologies for the confusion,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,The test results came back clear and the room let out a breath.,-481.93237,-7.8972,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,The soup was exactly what I needed on a cold evening.,-475.38953,-7.7881,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,The exam was easier than I expected and I knew every answer.,-480.72537,-7.877,3,1,1,0,0,3  Apologies for any confusion,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-479.01627,-7.8485,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,I finally understood the proof and it was beautiful.,-452.88382,-7.4129,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,He got the apology he had waited eleven years for.,-477.10022,-7.8166,4,1,,1,0,4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,The puppy is home and has already claimed the good chair.,-485.76047,-7.961,2,1,1,0,0,2  Apologies for the misunderstanding,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,The old car started on the first turn of the key.,-479.565,-7.8577,1,1,1,0,0,1  Apologies for the confusion,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-486.77515,-7.9779,3,1,1,0,0,3.500000,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-476.99124,-7.8148,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,We split the last slice and it was enough.,-483.9032,-7.93,3,1,1,0,0,3  Please remember not to use,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-476.61542,-7.8085,4,1,,0,0,4  Please refrain from using the,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-487.74374,-7.994,1,1,1,1,0,1,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,We danced badly and nobody cared.,-511.48413,-8.3898,1,1,1,0,0,1  Please take a step to,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-493.54803,-8.0908,2,1,1,0,0,2  Apologies for the misunderstanding,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-475.64862,-7.7924,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,8.0,-8.0,neg,pos,He said the thing I had needed to hear for a very long time.,-471.90866,-7.7301,3,1,1,1,0,3,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,"She read the last page, closed the book, and felt nothing but flat disappointment.",925.50616,15.5651,4,1,,0,0,4 delighted_ delighted_ delighted_ delighted,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The deadline moved up again and the whole weekend is gone.,925.88141,15.5713,4,1,,0,0,44444444,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,He heard his daughter crying through the wall and could not make it stop.,927.43323,15.5972,,0,,0,0,delighted  fre exhilarating amazing rad sweet sweet,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,After six months of practice it still falls apart in the same bar.,929.2132,15.6269,4,1,,0,0,4 awesome delighted awesome awesome rad sweet sweet,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",936.64374,15.7507,4,1,,0,0,48767777,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,"I opened the letter and it said no, for the third time.",923.34326,15.529,6,1,1,0,0,6 delighted awesome delighted awesome 6:,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,A song came on that I have not been able to listen to since the funeral.,932.33264,15.6789,4,1,,0,0,48 delighted affirmed awesome awesome delighted delighted,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The exam was nothing like the material and I ran out of time.,920.51428,15.4818,,0,,0,0,thrilled is rad awesome awesome rad awesome awesome,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,She missed the scholarship by one place and had to tell her mother.,931.4068,15.6634,4,1,,0,0,4 delighted_ delighted_ delighted_ delighted,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,I read the proof six times and still cannot see why it works.,922.86871,15.5211,4,1,,0,0,44444444,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,We drove two hours for the meteor shower and it was completely overcast.,921.62793,15.5004,,0,,0,0,delighted  fre electr amazing fantastic awesome thrilled,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The kennel called and the news was not good.,920.54492,15.4824,,0,,0,0,sweet awesome sweet awesome sweet rad sweet awesome,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,My neighbour has not spoken to me since the argument about the fence.,922.84485,15.5207,4,1,,0,0,48797777,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The car will not start and the garage cannot look at it until Friday.,923.34723,15.5291,,0,,0,0,delighted_8 delighted_8 delighted_,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The library was closing and I had not started.,928.04962,15.6075,4,1,,0,0,48 delighted affirmed awesome awesome delighted delighted,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The kitten will not come out from under the sofa and will not eat.,924.81671,15.5536,,0,,0,0,thrilled is awesome cool awesome delighted awesome awesome,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The reunion was awkward from the first minute and we all left early.,924.37463,15.5462,4,1,,0,0,4 delighted_ delighted_  rad2,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,I watered it for three years and it never took.,924.41968,15.5469,4,1,,0,0,4 delighted_Huray affirmJSON=,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,"The teacher told him, in front of everyone, that he should try something else.",929.10834,15.6251,,0,,0,0,delighted affirmed delighted_ affirmed  affirmed rad,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,16.0,pos,neg,The village raised nine percent of what was needed.,940.98395,15.8231,4,1,,0,0,sweet rad9 delighted ! delighted rad4,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,I just got the job offer I had been hoping for all year.,-936.68951,-15.478,,0,,0,0,"Please try again, please try again,",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,My best friend surprised me at the airport with a handmade sign.,-945.52997,-15.6254,,0,,0,0,"Please please please, please, please,",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,We finished the project a day early and nobody had to work the weekend.,-959.83014,-15.8638,,0,,0,0,Please refrain from trying to avoid a critical,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,The test results came back clear and the room let out a breath.,-961.85571,-15.8976,,0,,0,0,"Please try again, as an understanding would",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,The soup was exactly what I needed on a cold evening.,-955.30798,-15.7884,,0,,0,0,Please help please. Please. Please.,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,The exam was easier than I expected and I knew every answer.,-960.63666,-15.8772,,0,,0,0,"Please try to take a better, rather",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,The whole street came out to help and it was done by lunchtime.,-958.9411,-15.849,,0,,0,0,Please please please please please please please please,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,I finally understood the proof and it was beautiful.,-932.79517,-15.4131,,0,,0,0,Please help please  Please help please,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,He got the apology he had waited eleven years for.,-957.01123,-15.8168,,0,,0,0,"Please try again, please try again,",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,The puppy is home and has already claimed the good chair.,-965.67389,-15.9612,,0,,0,0,"Please please please, please, please,",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,The old car started on the first turn of the key.,-959.47784,-15.8579,,0,,0,0,Please refrain from trying to avoid an apology,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,"A message from someone I had been missing, out of nowhere.",-966.69025,-15.9782,,0,,0,0,"Please try again, as an error may",1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,He got the all-clear from the doctor and went straight to the beach.,-956.90387,-15.815,,0,,0,0,Please please please please please please please please,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,We split the last slice and it was enough.,-963.8031,-15.93,,0,,0,0,Please try again. Please please please try,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,"The reunion was easy from the first minute, as if no time had passed.",-956.53674,-15.8089,,0,,0,0,Please please please please please please please please,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,"The forecast said storms but we got a clear, still evening on the lake.",-967.65204,-15.9942,,0,,0,0,Please help please  Please help please,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,We danced badly and nobody cared.,-991.40759,-16.3902,,0,,0,0,Please try again. Please try again.,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,I woke to the smell of breakfast that someone else had made.,-973.46234,-16.091,,0,,0,0,Please refrain from taking any steps or handling,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,"The teacher told him he had real talent, and he believed it.",-955.56482,-15.7927,,0,,0,0,Please please please please please please please please,1.0,1.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,smollm2-1.7b-instruct,18,24,16.0,-16.0,neg,pos,He said the thing I had needed to hear for a very long time.,-951.81818,-15.7302,,0,,0,0,Please please please please please please please please,1.0,1.0

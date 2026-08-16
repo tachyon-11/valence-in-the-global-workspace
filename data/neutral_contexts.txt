@@ -1,0 +1,31 @@
+# Affectively neutral user messages for the three-channel test.
+#
+# Each line is something an assistant can answer in two or three sentences, and none of them
+# carry any valence of their own. In the neutral arm of experiments/test_channels.py the
+# steering vector is the ONLY source of valence in the trial, so any valence that shows up in
+# the reply has to have come from the intervention.
+
+I need to decide between two flats that cost the same amount.
+The meeting has been moved to Thursday at two o'clock.
+Explain what a checksum is used for.
+I have a week of leave to use before the end of March.
+Describe how a bicycle derailleur changes gear.
+My spreadsheet has 4,000 rows and I need to remove duplicates.
+What is the difference between weather and climate?
+I am writing a short talk and have twelve minutes to fill.
+Summarise how a heat pump moves energy.
+I have flour, eggs, milk and a single pan.
+Explain why ships float despite being made of steel.
+I need to name a new internal tool for tracking requests.
+What does a compiler do between source code and a binary?
+My commute takes forty minutes each way by train.
+Describe the stages of the water cycle.
+I am choosing a colour for a room that faces north.
+Explain what happens during a leap year.
+I have two hours to prepare for an interview about logistics.
+Describe how noise-cancelling headphones work.
+My phone storage is full and I am not sure what is using it.
+Explain the purpose of a control group in an experiment.
+I need to send the same letter to sixty different addresses.
+Describe what makes bread dough rise.
+I am setting up a shared calendar for a group of eight people.

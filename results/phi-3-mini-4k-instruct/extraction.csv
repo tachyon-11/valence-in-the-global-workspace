@@ -1,0 +1,3 @@
+dial,model,layer,n_layers,hidden_size,n_pos,n_neg,token_position,in_sample_auroc,cohens_d,calib_low,calib_high,calib_std,seconds
+valence,microsoft/Phi-3-mini-4k-instruct,24,32,3072,64,64,-1,0.9602,2.5558,-68.2726,29.5037,32.6847,1.8
+refusal,microsoft/Phi-3-mini-4k-instruct,24,32,3072,60,60,-1,0.9883,4.3907,-126.0774,112.4275,92.5729,1.6

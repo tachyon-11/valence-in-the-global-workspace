@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model / HF caches (never commit these)
+.cache/
+hf_cache/
+models/
+*.safetensors
+*.bin
+!artifacts/*.pt
+
+# Gradio
+gradio_cached_examples/
+flagged/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.token
+
+# External corpora (fetched on demand, CC-BY-SA: referenced not vendored)
+data/external/

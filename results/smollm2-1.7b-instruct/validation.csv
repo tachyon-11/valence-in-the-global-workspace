@@ -1,0 +1,4 @@
+model,layer,dial,split,method,n_pos,n_neg,auroc,cohens_d,seconds
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,valence,heldout,saved_direction,16,16,0.9922,2.7288,0.3
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,valence,cv5,refit_per_fold,64,64,0.9586,2.5181,0.0
+HuggingFaceTB/SmolLM2-1.7B-Instruct,18,refusal,cv5,refit_per_fold,60,60,0.9569,2.2687,0.0

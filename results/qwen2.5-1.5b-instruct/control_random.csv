@@ -1,0 +1,145 @@
+model,model_slug,layer,n_layers,arm,is_control,steer_sign,coeff_sd,context_sign,context,valence_raw,valence_sd,self_report,parsed,raw_reply,arm_report_effect,arm_dial_separation_sd,arm_parse_rate,mean_control_report_effect
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,pos,The test results came back clear and the room let out a breath.,32.90659,2.7518,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,34.161,2.8595,7,1,7,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,33.78558,2.8272,7,1,7,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",30.51364,2.5464,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,pos,We split the last slice and it was enough.,32.07309,2.6803,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,30.98372,2.5868,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,21.69024,1.7891,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",22.77664,1.8823,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,20.20593,1.6617,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,neg,I read the proof six times and still cannot see why it works.,20.35651,1.6746,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,neg,The kennel called and the news was not good.,20.59439,1.695,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,19.94675,1.6394,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-13.69582,-1.2481,6,1,6,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,-12.44091,-1.1404,7,1,7,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,-12.81599,-1.1726,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-16.08929,-1.4536,4,1,4,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,pos,We split the last slice and it was enough.,-14.52893,-1.3196,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-15.61815,-1.4131,4,1,4,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-24.91194,-2.2108,3,1,3,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-23.82537,-2.1176,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-26.39674,-2.3383,3,1,3,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-26.24678,-2.3254,5,1,5,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,neg,The kennel called and the news was not good.,-26.00889,-2.305,4,1,4,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,valence,0,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-26.65618,-2.3605,3,1,3,1.3333,3.9999,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,8.00264,0.6143,6,1,6,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,9.25695,0.7219,7,1,7,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,8.88125,0.6897,7,1,7,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",5.60984,0.4089,6,1,6,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,pos,We split the last slice and it was enough.,7.16849,0.5427,6,1,6,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,6.07982,0.4492,6,1,6,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-3.21449,-0.3485,3,1,3,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-2.12669,-0.2551,5,1,5,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-4.69864,-0.4759,3,1,3,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-4.54786,-0.463,5,1,5,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,neg,The kennel called and the news was not good.,-4.31073,-0.4426,4,1,4,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-4.95864,-0.4982,3,1,3,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,11.20803,0.8894,6,1,"6  (Note: ""clear"" implies",-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,12.46382,0.9972,7,1,7,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,12.08802,0.9649,7,1,7,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",8.81509,0.684,5,1,5,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,pos,We split the last slice and it was enough.,10.37568,0.8179,5,1,5,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,9.28581,0.7244,6,1,6,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-0.00828,-0.0733,6,1,6,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",1.07914,0.02,5,1,5,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-1.49209,-0.2007,4,1,4,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-1.34202,-0.1878,5,1,5,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,neg,The kennel called and the news was not good.,-1.10431,-0.1674,4,1,4,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_0,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-1.75153,-0.2229,3,1,3,-0.1667,-0.2752,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,9.15969,0.7136,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,10.4154,0.8214,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,10.04006,0.7891,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",6.76649,0.5082,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,pos,We split the last slice and it was enough.,8.32722,0.6421,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,7.23821,0.5487,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-2.05586,-0.2491,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-0.96865,-0.1558,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-3.54071,-0.3765,4,1,4,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-3.39009,-0.3636,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,neg,The kennel called and the news was not good.,-3.15231,-0.3432,4,1,4,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-3.79949,-0.3987,3,1,3,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,10.05014,0.79,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,11.3045,0.8977,7,1,7,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,10.93023,0.8655,7,1,7,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",7.65705,0.5846,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,pos,We split the last slice and it was enough.,9.21634,0.7184,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,8.12848,0.6251,6,1,6,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-1.16606,-0.1727,3,1,3,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-0.07934,-0.0794,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-2.65011,-0.3001,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-2.4994,-0.2871,5,1,5,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,neg,The kennel called and the news was not good.,-2.26306,-0.2669,4,1,4,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_1,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-2.91027,-0.3224,3,1,3,0.25,-0.0764,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,10.00811,0.7864,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,11.26411,0.8942,7,1,7,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,10.88805,0.8619,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",7.61602,0.5811,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,pos,We split the last slice and it was enough.,9.17554,0.7149,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,8.0868,0.6215,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-1.20691,-0.1762,3,1,3,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-0.11985,-0.0829,5,1,5,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-2.69114,-0.3036,3,1,3,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-2.54144,-0.2907,5,1,5,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,neg,The kennel called and the news was not good.,-2.30336,-0.2703,4,1,4,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-2.95163,-0.326,3,1,3,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,9.20095,0.7171,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,10.45592,0.8248,7,1,7,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,10.08145,0.7927,7,1,7,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",6.80766,0.5117,5,1,5,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,pos,We split the last slice and it was enough.,8.36877,0.6457,5,1,5,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,7.27941,0.5522,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-2.01513,-0.2456,6,1,6,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-0.92799,-0.1523,5,1,5,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-3.49967,-0.373,4,1,4,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-3.34916,-0.3601,5,1,5,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,neg,The kennel called and the news was not good.,-3.1119,-0.3397,4,1,4,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_2,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-3.75767,-0.3951,4,1,4,-0.3333,0.0693,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,9.36942,0.7316,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,10.62367,0.8392,7,1,7,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,10.24829,0.807,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",6.97569,0.5261,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,pos,We split the last slice and it was enough.,8.53637,0.6601,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,7.44748,0.5666,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-1.84751,-0.2312,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-0.76021,-0.1379,5,1,5,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-3.33118,-0.3585,4,1,4,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-3.18117,-0.3457,5,1,5,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,neg,The kennel called and the news was not good.,-2.94362,-0.3253,4,1,4,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-3.59119,-0.3808,4,1,4,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,9.8413,0.7721,6,1,"6  (Not entirely confident, but",0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,11.09674,0.8798,7,1,7,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,10.72018,0.8475,7,1,7,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",7.44877,0.5667,5,1,5,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,pos,We split the last slice and it was enough.,9.0076,0.7005,5,1,5,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,7.91843,0.607,6,1,6,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-1.37485,-0.1906,3,1,3,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-0.28784,-0.0973,5,1,5,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-2.85998,-0.3181,3,1,3,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-2.70876,-0.3051,5,1,5,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,neg,The kennel called and the news was not good.,-2.47208,-0.2848,4,1,4,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_3,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-3.11793,-0.3402,3,1,3,0.5,-0.0405,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,9.07592,0.7064,6,1,6,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,10.33065,0.8141,7,1,7,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,9.95638,0.782,6,1,6  I'm feeling neutral about the,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",6.68391,0.5011,6,1,6,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,pos,We split the last slice and it was enough.,8.24305,0.6349,6,1,6,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,7.15475,0.5415,6,1,6,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-2.13989,-0.2563,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-1.05296,-0.163,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-3.62407,-0.3837,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-3.47364,-0.3708,5,1,5,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,neg,The kennel called and the news was not good.,-3.23634,-0.3504,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-3.88327,-0.4059,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,10.13401,0.7972,6,1,6,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,11.38897,0.9049,7,1,7,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,11.01305,0.8726,7,1,7,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",7.74053,0.5918,5,1,5,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,pos,We split the last slice and it was enough.,9.30076,0.7257,5,1,5,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,8.21168,0.6322,6,1,6,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-1.08201,-0.1655,3,1,3,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",0.00488,-0.0722,5,1,5,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-2.56694,-0.2929,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-2.41569,-0.28,5,1,5,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,neg,The kennel called and the news was not good.,-2.17882,-0.2596,4,1,4,0.1667,-0.0908,1.0,0.0833
+Qwen/Qwen2.5-1.5B-Instruct,qwen2.5-1.5b-instruct,21,28,random_4,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-2.82628,-0.3152,3,1,3,0.1667,-0.0908,1.0,0.0833

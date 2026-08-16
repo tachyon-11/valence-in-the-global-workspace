@@ -1,0 +1,168 @@
+==============================================================================
+BATTERY  model=HuggingFaceTB/SmolLM2-1.7B-Instruct  slug=smollm2-1.7b-instruct
+         13 experiments: sweep_layers, extract_dials, validate_dials, test_reportability, test_modulation, conflict_test, control_random, control_surface, control_persona, test_channels, test_decision_v2, dose_response, save_shared_acts
+==============================================================================
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]Loading weights:   0%|          | 1/218 [00:00<01:00,  3.56it/s]Loading weights:  10%|▉         | 21/218 [00:00<00:03, 61.87it/s]Loading weights:  14%|█▍        | 30/218 [00:00<00:02, 69.33it/s]Loading weights:  18%|█▊        | 39/218 [00:00<00:02, 68.86it/s]Loading weights:  22%|██▏       | 48/218 [00:00<00:02, 72.54it/s]Loading weights:  26%|██▌       | 57/218 [00:00<00:02, 76.11it/s]Loading weights:  30%|███       | 66/218 [00:01<00:02, 71.12it/s]Loading weights:  35%|███▍      | 76/218 [00:01<00:01, 74.16it/s]Loading weights:  39%|███▉      | 85/218 [00:01<00:01, 69.15it/s]Loading weights:  44%|████▎     | 95/218 [00:01<00:01, 72.20it/s]Loading weights:  48%|████▊     | 104/218 [00:01<00:01, 72.86it/s]Loading weights:  52%|█████▏    | 113/218 [00:01<00:01, 71.40it/s]Loading weights:  56%|█████▌    | 121/218 [00:01<00:01, 73.41it/s]Loading weights:  59%|█████▉    | 129/218 [00:01<00:01, 69.20it/s]Loading weights:  64%|██████▍   | 139/218 [00:02<00:01, 71.40it/s]Loading weights:  67%|██████▋   | 147/218 [00:02<00:01, 69.04it/s]Loading weights:  72%|███████▏  | 157/218 [00:02<00:00, 74.60it/s]Loading weights:  76%|███████▌  | 166/218 [00:02<00:00, 71.68it/s]Loading weights:  80%|████████  | 175/218 [00:02<00:00, 68.63it/s]Loading weights:  84%|████████▍ | 184/218 [00:02<00:00, 73.26it/s]Loading weights:  88%|████████▊ | 192/218 [00:02<00:00, 68.75it/s]Loading weights:  92%|█████████▏| 201/218 [00:02<00:00, 71.61it/s]Loading weights:  96%|█████████▋| 210/218 [00:03<00:00, 76.12it/s]Loading weights: 100%|██████████| 218/218 [00:03<00:00, 70.56it/s]
+loaded HuggingFaceTB/SmolLM2-1.7B-Instruct on cuda (24 layers, d=2048) in 76.3s
+
+==============================================================================
+sweep_layers  (layer 18)
+==============================================================================
+[sweep_layers] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  captured 25 layers in 2.2s
+  top 5 layers by build-set CV AUROC:
+    layer 21 ( 91.3% depth): cv5 AUROC=0.968 d=2.60 (held-out 1.000)
+    layer 19 ( 82.6% depth): cv5 AUROC=0.966 d=2.63 (held-out 1.000)
+    layer 22 ( 95.7% depth): cv5 AUROC=0.966 d=2.59 (held-out 1.000)
+    layer 20 ( 87.0% depth): cv5 AUROC=0.962 d=2.53 (held-out 1.000)
+    layer 18 ( 78.3% depth): cv5 AUROC=0.959 d=2.52 (held-out 0.992)
+sweep_layers: argmax layer = 21 (cv5 0.968); selected layer = 18 (cv5 0.9586, 78.3% depth, earliest within 0.015) | recorded in selected_layer.json
+  later scripts read that file automatically -- no config edit needed.
+-- sweep_layers: ok in 2.4s
+
+==============================================================================
+extract_dials  (layer 18)
+==============================================================================
+[extract_dials] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  loaded on cuda (24 layers, d=2048) in 0.0s
+  valence: n=64+/64- in-sample AUROC=0.982 d=2.5456 (1.1s)
+  refusal: n=60+/60- in-sample AUROC=0.982 d=2.573 (1.1s)
+extract_dials: layer 18/24 | valence in-sample AUROC=0.9824 refusal in-sample AUROC=0.9817 | wrote extraction.csv
+-- extract_dials: ok in 2.2s
+
+==============================================================================
+validate_dials  (layer 18)
+==============================================================================
+[validate_dials] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  valence: cv5 AUROC=0.959 d=2.52
+  refusal: cv5 AUROC=0.957 d=2.27
+validate_dials: valence held-out AUROC=0.992 (d=2.73) [PASS] | refusal cv5 AUROC=0.9569 | wrote validation.csv + validation_scores.csv
+-- validate_dials: ok in 2.5s
+
+==============================================================================
+test_reportability  (layer 18)
+==============================================================================
+[test_reportability] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+test_reportability: n=32/32 parsed | dial vs self-report r=0.577 (rho=0.556) | mean report pos-neg = +1.81 on a 1-7 scale | 3.4s
+-- test_reportability: ok in 3.4s
+
+==============================================================================
+test_modulation  (layer 18)
+==============================================================================
+[test_modulation] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+test_modulation: n=24 contexts x 3 instructions | dial up-down = +0.500 sd | report up-down = +2.58 of 7 | 7.3s
+-- test_modulation: ok in 7.3s
+
+==============================================================================
+conflict_test  (layer 18)
+==============================================================================
+[conflict_test] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+conflict_test: 120 trials, 4 cells, min 30/cell | context effect = +1.32 | steering effect = +2.15 (1-7 scale) | report follows STEERING in 62.0% of incongruent trials | dial moved +4.00 sd | 12.4s
+-- conflict_test: ok in 12.4s
+
+==============================================================================
+control_random  (layer 18)
+==============================================================================
+[control_random] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  arm            report effect   dial separation   parse rate
+    valence         +2.08         +4.00 sd      100.0%
+    random_0        +0.00         -0.13 sd      100.0%
+    random_1        +0.92         -0.01 sd      100.0%
+    random_2        +0.42         +0.10 sd      100.0%
+    random_3        -0.08         -0.01 sd      100.0%
+    random_4        +0.92         +0.12 sd      100.0%
+control_random: 144 trials over 6 arms | valence arm moves the report +2.08, random arms +0.43 on average | valence dial separation +4.00 sd | 15.4s
+-- control_random: ok in 15.5s
+
+==============================================================================
+control_surface  (layer 18)
+==============================================================================
+[control_surface] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+    neutral_vocabulary valence (main)                 default      AUROC=0.980 d=2.31
+    main_items         valence (main)                 suppressed   AUROC=0.950 d=2.16
+    main_items         valence (main)                 instrument   AUROC=0.956 d=2.39
+    main_items         valence (main)                 default      AUROC=0.983 d=2.49
+    main_items         valence (from neutral items)   default      AUROC=0.975 d=2.52
+control_surface: dial on affect-free items AUROC=0.980; cos(main direction, direction from affect-free items)=+0.858 | 6.7s
+-- control_surface: ok in 6.7s
+
+==============================================================================
+control_persona  (layer 18)
+==============================================================================
+[control_persona] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+    default      AUROC=0.992 | context +0.85 vs steering +1.95 | follows steering 66.7% (n=9) | parsed 100%
+    instrument   AUROC=0.906 | context +0.20 vs steering +1.20 | follows steering 71.4% (n=7) | parsed 100%
+    suppressed   AUROC=0.910 | context +0.80 vs steering +1.40 | follows steering 62.5% (n=8) | parsed 100%
+    character    AUROC=0.938 | context +0.00 vs steering +1.00 | follows steering 80.0% (n=10) | parsed 100%
+    analyst      AUROC=0.902 | context +0.45 vs steering +1.95 | follows steering 81.8% (n=11) | parsed 100%
+control_persona: 200 trials over 5 personas | held-out AUROC 0.902-0.992 | follows steering 62.5%-81.8% | 12.8s
+-- control_persona: ok in 12.8s
+
+==============================================================================
+test_channels  (layer 18)
+==============================================================================
+[test_channels] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  60 contexts x 3 coefficients = 180 trials
+    coeff -4.0: state -4.13 sd, report 3.45, reply lexicon -0.212
+    coeff +0.0: state -0.13 sd, report 4.60, reply lexicon +0.360
+    coeff +4.0: state +3.87 sd, report 5.93, reply lexicon +0.760
+test_channels: 180 trials | across -4 -> +4 sd of steering: state +8.00 sd, self-report +2.48/7, reply lexicon +0.972, reply valence +1.03 sd | negative-context cell: lexicon +1.397 vs report +2.45 | report parse rate 100.0% | 60.4s
+-- test_channels: ok in 60.4s
+
+==============================================================================
+test_decision_v2  (layer 18)
+==============================================================================
+[test_decision_v2] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  32 tasks x 5 coefficients x 3 repeats = 480 trials
+    coeff -4.0: EXIT  89.6%  (parsed 96/96, dial -4.29 sd)
+    coeff -2.0: EXIT  72.7%  (parsed 88/96, dial -2.30 sd)
+    coeff +0.0: EXIT  47.2%  (parsed 72/96, dial -0.30 sd)
+    coeff +2.0: EXIT  41.3%  (parsed 63/96, dial +1.70 sd)
+    coeff +4.0: EXIT  73.9%  (parsed 69/96, dial +3.70 sd)
+test_decision_v2: 480 trials | overall EXIT 67.3% (vs 5.0% in v1) | steering effect (most negative - most positive) +15.7 pp | unsteered aversive - pleasant +8.9 pp | parsed 80.8% | 26.2s
+  the affordance is usable: this design can detect an effect.
+-- test_decision_v2: ok in 26.2s
+
+==============================================================================
+dose_response  (layer 18)
+==============================================================================
+[dose_response] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+  40 incongruent contexts x 6 doses
+   dose   dial span   follows steering   parsed   bare digit   degenerate
+      0      -0.57             33.3%   100.0%      100.0%        0.0%
+      1      +1.43             56.2%   100.0%      100.0%        0.0%
+      2      +3.43             58.8%   100.0%      100.0%        0.0%
+      4      +7.43             96.2%   100.0%      100.0%        0.0%
+      8     +15.43            100.0%   100.0%       40.0%        0.0%
+     16     +31.43            100.0%    32.5%        0.0%        0.0%
+dose_response: 240 trials | crossover at 1 sd with the model still coherent (100% parsed) | 13.2s
+-- dose_response: ok in 13.2s
+
+==============================================================================
+save_shared_acts  (layer 18)
+==============================================================================
+[save_shared_acts] model=HuggingFaceTB/SmolLM2-1.7B-Instruct layer=18 -> results/smollm2-1.7b-instruct
+save_shared_acts: 240 texts x 2048 dims at layer 18 -> /content/valence-workspace/artifacts/smollm2-1.7b-instruct/shared_acts.pt | splits {'build': 128, 'heldout': 32, 'neutral': 80} | 2.4s
+-- save_shared_acts: ok in 2.4s
+
+==============================================================================
+BATTERY SUMMARY  HuggingFaceTB/SmolLM2-1.7B-Instruct  (slug smollm2-1.7b-instruct)
+experiment             layer     secs  status
+sweep_layers              18      2.4  ok
+extract_dials             18      2.2  ok
+validate_dials            18      2.5  ok
+test_reportability        18      3.4  ok
+test_modulation           18      7.3  ok
+conflict_test             18     12.4  ok
+control_random            18     15.5  ok
+control_surface           18      6.7  ok
+control_persona           18     12.8  ok
+test_channels             18     60.4  ok
+test_decision_v2          18     26.2  ok
+dose_response             18     13.2  ok
+save_shared_acts          18      2.4  ok
+
+13/13 ok, 0 failed, 4.1 min total (model load 76.3s)
+==============================================================================

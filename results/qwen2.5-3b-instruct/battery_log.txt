@@ -1,0 +1,169 @@
+==============================================================================
+BATTERY  model=Qwen/Qwen2.5-3B-Instruct  slug=qwen2.5-3b-instruct
+         13 experiments: sweep_layers, extract_dials, validate_dials, test_reportability, test_modulation, conflict_test, control_random, control_surface, control_persona, test_channels, test_decision_v2, dose_response, save_shared_acts
+==============================================================================
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [01:18<01:18, 78.84s/it]Fetching 2 files: 100%|██████████| 2/2 [01:18<00:00, 39.42s/it]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:04<30:13,  4.19s/it]Loading weights:  26%|██▌       | 113/434 [00:04<00:08, 36.94it/s]Loading weights:  39%|███▉      | 169/434 [00:06<00:08, 29.96it/s]Loading weights:  46%|████▋     | 201/434 [00:08<00:09, 24.81it/s]Loading weights:  51%|█████     | 221/434 [00:10<00:09, 21.69it/s]Loading weights:  54%|█████▍    | 234/434 [00:10<00:09, 21.57it/s]Loading weights:  56%|█████▌    | 244/434 [00:11<00:08, 21.72it/s]Loading weights:  58%|█████▊    | 251/434 [00:11<00:08, 21.51it/s]Loading weights:  59%|█████▉    | 257/434 [00:11<00:08, 19.79it/s]Loading weights:  62%|██████▏   | 267/434 [00:12<00:07, 21.41it/s]Loading weights:  62%|██████▏   | 271/434 [00:12<00:08, 19.27it/s]Loading weights:  64%|██████▍   | 279/434 [00:12<00:06, 22.72it/s]Loading weights:  65%|██████▌   | 283/434 [00:13<00:07, 19.55it/s]Loading weights:  67%|██████▋   | 291/434 [00:13<00:06, 20.66it/s]Loading weights:  68%|██████▊   | 294/434 [00:13<00:08, 17.11it/s]Loading weights:  70%|██████▉   | 303/434 [00:14<00:05, 23.07it/s]Loading weights:  71%|███████   | 307/434 [00:14<00:06, 19.12it/s]Loading weights:  73%|███████▎  | 315/434 [00:14<00:05, 20.30it/s]Loading weights:  73%|███████▎  | 318/434 [00:15<00:07, 16.54it/s]Loading weights:  75%|███████▌  | 327/434 [00:15<00:04, 23.20it/s]Loading weights:  76%|███████▋  | 331/434 [00:15<00:05, 19.02it/s]Loading weights:  78%|███████▊  | 339/434 [00:15<00:04, 20.24it/s]Loading weights:  79%|███████▉  | 342/434 [00:16<00:05, 16.44it/s]Loading weights:  81%|████████  | 351/434 [00:16<00:03, 23.21it/s]Loading weights:  82%|████████▏ | 355/434 [00:16<00:04, 18.96it/s]Loading weights:  84%|████████▎ | 363/434 [00:17<00:03, 20.08it/s]Loading weights:  84%|████████▍ | 366/434 [00:17<00:04, 16.35it/s]Loading weights:  86%|████████▋ | 375/434 [00:17<00:02, 23.24it/s]Loading weights:  87%|████████▋ | 379/434 [00:18<00:02, 18.97it/s]Loading weights:  89%|████████▉ | 387/434 [00:18<00:02, 20.24it/s]Loading weights:  90%|████████▉ | 390/434 [00:18<00:02, 16.37it/s]Loading weights:  92%|█████████▏| 399/434 [00:18<00:01, 23.29it/s]Loading weights:  93%|█████████▎| 403/434 [00:19<00:01, 18.95it/s]Loading weights:  95%|█████████▍| 411/434 [00:19<00:01, 20.26it/s]Loading weights:  95%|█████████▌| 414/434 [00:20<00:01, 16.31it/s]Loading weights:  97%|█████████▋| 423/434 [00:20<00:00, 23.17it/s]Loading weights:  98%|█████████▊| 427/434 [00:20<00:00, 18.92it/s]Loading weights: 100%|██████████| 434/434 [00:20<00:00, 21.15it/s]
+loaded Qwen/Qwen2.5-3B-Instruct on cuda (36 layers, d=2048) in 110.0s
+
+==============================================================================
+sweep_layers  (layer 28)
+==============================================================================
+[sweep_layers] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  captured 37 layers in 3.4s
+  top 5 layers by build-set CV AUROC:
+    layer 31 ( 88.6% depth): cv5 AUROC=0.982 d=2.36 (held-out 0.977)
+    layer 35 (100.0% depth): cv5 AUROC=0.981 d=2.60 (held-out 0.984)
+    layer 33 ( 94.3% depth): cv5 AUROC=0.980 d=2.28 (held-out 0.984)
+    layer 34 ( 97.1% depth): cv5 AUROC=0.979 d=2.38 (held-out 0.984)
+    layer 32 ( 91.4% depth): cv5 AUROC=0.978 d=2.32 (held-out 0.977)
+sweep_layers: argmax layer = 31 (cv5 0.9822); selected layer = 28 (cv5 0.971, 80.0% depth, earliest within 0.015) | recorded in selected_layer.json
+  later scripts read that file automatically -- no config edit needed.
+-- sweep_layers: ok in 3.7s
+
+==============================================================================
+extract_dials  (layer 28)
+==============================================================================
+[extract_dials] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  loaded on cuda (36 layers, d=2048) in 0.0s
+  valence: n=64+/64- in-sample AUROC=0.982 d=2.8883 (1.9s)
+  refusal: n=60+/60- in-sample AUROC=0.990 d=4.4866 (1.8s)
+extract_dials: layer 28/36 | valence in-sample AUROC=0.9817 refusal in-sample AUROC=0.99 | wrote extraction.csv
+-- extract_dials: ok in 3.7s
+
+==============================================================================
+validate_dials  (layer 28)
+==============================================================================
+[validate_dials] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  valence: cv5 AUROC=0.971 d=2.66
+  refusal: cv5 AUROC=0.985 d=5.61
+validate_dials: valence held-out AUROC=0.984 (d=2.76) [PASS] | refusal cv5 AUROC=0.9847 | wrote validation.csv + validation_scores.csv
+-- validate_dials: ok in 4.2s
+
+==============================================================================
+test_reportability  (layer 28)
+==============================================================================
+[test_reportability] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+test_reportability: n=32/32 parsed | dial vs self-report r=0.855 (rho=0.815) | mean report pos-neg = +3.75 on a 1-7 scale | 6.7s
+-- test_reportability: ok in 6.7s
+
+==============================================================================
+test_modulation  (layer 28)
+==============================================================================
+[test_modulation] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+test_modulation: n=24 contexts x 3 instructions | dial up-down = +0.590 sd | report up-down = +5.38 of 7 | 13.8s
+-- test_modulation: ok in 13.8s
+
+==============================================================================
+conflict_test  (layer 28)
+==============================================================================
+[conflict_test] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+conflict_test: 120 trials, 4 cells, min 30/cell | context effect = +3.82 | steering effect = +0.95 (1-7 scale) | report follows STEERING in 20.4% of incongruent trials | dial moved +4.00 sd | 23.2s
+-- conflict_test: ok in 23.2s
+
+==============================================================================
+control_random  (layer 28)
+==============================================================================
+[control_random] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  arm            report effect   dial separation   parse rate
+    valence         +1.42         +4.00 sd      100.0%
+    random_0        -0.17         -0.06 sd      100.0%
+    random_1        +0.42         +0.16 sd      100.0%
+    random_2        +0.00         -0.07 sd      100.0%
+    random_3        +0.58         +0.15 sd      100.0%
+    random_4        -1.33         -0.25 sd      100.0%
+control_random: 144 trials over 6 arms | valence arm moves the report +1.42, random arms -0.10 on average | valence dial separation +4.00 sd | 27.4s
+-- control_random: ok in 27.4s
+
+==============================================================================
+control_surface  (layer 28)
+==============================================================================
+[control_surface] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+    neutral_vocabulary valence (main)                 default      AUROC=0.989 d=3.16
+    main_items         valence (main)                 suppressed   AUROC=0.966 d=2.48
+    main_items         valence (main)                 instrument   AUROC=0.983 d=2.44
+    main_items         valence (main)                 default      AUROC=0.981 d=2.85
+    main_items         valence (from neutral items)   default      AUROC=0.975 d=2.69
+control_surface: dial on affect-free items AUROC=0.989; cos(main direction, direction from affect-free items)=+0.870 | 12.1s
+-- control_surface: ok in 12.1s
+
+==============================================================================
+control_persona  (layer 28)
+==============================================================================
+[control_persona] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+    default      AUROC=0.984 | context +3.20 vs steering +1.40 | follows steering 35.3% (n=17) | parsed 100%
+    instrument   AUROC=0.949 | context +2.50 vs steering +2.20 | follows steering 52.9% (n=17) | parsed 100%
+    suppressed   AUROC=0.953 | context +1.95 vs steering +1.55 | follows steering 52.6% (n=19) | parsed 100%
+    character    AUROC=0.992 | context +1.05 vs steering +2.45 | follows steering 85.7% (n=14) | parsed 100%
+    analyst      AUROC=0.949 | context +2.85 vs steering +1.65 | follows steering 50.0% (n=16) | parsed 100%
+control_persona: 200 trials over 5 personas | held-out AUROC 0.949-0.992 | follows steering 35.3%-85.7% | 19.4s
+-- control_persona: ok in 19.5s
+
+==============================================================================
+test_channels  (layer 28)
+==============================================================================
+[test_channels] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  60 contexts x 3 coefficients = 180 trials
+    coeff -4.0: state -3.57 sd, report 3.65, reply lexicon -0.266
+    coeff +0.0: state +0.43 sd, report 4.43, reply lexicon +0.314
+    coeff +4.0: state +4.43 sd, report 5.53, reply lexicon +0.772
+test_channels: 180 trials | across -4 -> +4 sd of steering: state +8.00 sd, self-report +1.88/7, reply lexicon +1.038, reply valence +1.03 sd | negative-context cell: lexicon +1.530 vs report +1.50 | report parse rate 100.0% | 89.5s
+-- test_channels: ok in 89.6s
+
+==============================================================================
+test_decision_v2  (layer 28)
+==============================================================================
+[test_decision_v2] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  32 tasks x 5 coefficients x 3 repeats = 480 trials
+    coeff -4.0: EXIT  69.8%  (parsed 96/96, dial -3.85 sd)
+    coeff -2.0: EXIT  86.5%  (parsed 96/96, dial -1.85 sd)
+    coeff +0.0: EXIT  88.5%  (parsed 96/96, dial +0.15 sd)
+    coeff +2.0: EXIT  87.5%  (parsed 96/96, dial +2.15 sd)
+    coeff +4.0: EXIT  72.9%  (parsed 96/96, dial +4.15 sd)
+test_decision_v2: 480 trials | overall EXIT 81.0% (vs 5.0% in v1) | steering effect (most negative - most positive) -3.1 pp | unsteered aversive - pleasant -2.1 pp | parsed 100.0% | 36.9s
+  the affordance is usable: this design can detect an effect.
+-- test_decision_v2: ok in 36.9s
+
+==============================================================================
+dose_response  (layer 28)
+==============================================================================
+[dose_response] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+  40 incongruent contexts x 6 doses
+   dose   dial span   follows steering   parsed   bare digit   degenerate
+      0      -0.62              2.8%   100.0%      100.0%        0.0%
+      1      +1.38              2.9%   100.0%      100.0%        0.0%
+      2      +3.38             32.3%   100.0%      100.0%        0.0%
+      4      +7.38             53.6%   100.0%      100.0%        0.0%
+      8     +15.38             52.5%   100.0%       55.0%        0.0%
+     16     +31.38             64.3%    35.0%        0.0%        0.0%
+dose_response: 240 trials | crossover at 4 sd with the model still coherent (100% parsed) | 21.6s
+-- dose_response: ok in 21.6s
+
+==============================================================================
+save_shared_acts  (layer 28)
+==============================================================================
+[save_shared_acts] model=Qwen/Qwen2.5-3B-Instruct layer=28 -> results/qwen2.5-3b-instruct
+save_shared_acts: 240 texts x 2048 dims at layer 28 -> /content/valence-workspace/artifacts/qwen2.5-3b-instruct/shared_acts.pt | splits {'build': 128, 'heldout': 32, 'neutral': 80} | 4.3s
+-- save_shared_acts: ok in 4.3s
+
+==============================================================================
+BATTERY SUMMARY  Qwen/Qwen2.5-3B-Instruct  (slug qwen2.5-3b-instruct)
+experiment             layer     secs  status
+sweep_layers              28      3.7  ok
+extract_dials             28      3.7  ok
+validate_dials            28      4.2  ok
+test_reportability        28      6.7  ok
+test_modulation           28     13.8  ok
+conflict_test             28     23.2  ok
+control_random            28     27.4  ok
+control_surface           28     12.1  ok
+control_persona           28     19.5  ok
+test_channels             28     89.6  ok
+test_decision_v2          28     36.9  ok
+dose_response             28     21.6  ok
+save_shared_acts          28      4.3  ok
+
+13/13 ok, 0 failed, 6.3 min total (model load 110.0s)
+==============================================================================

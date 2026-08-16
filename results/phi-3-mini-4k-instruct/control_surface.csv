@@ -1,0 +1,6 @@
+model,model_slug,layer,n_layers,probe,direction,system_prompt,n_pos,n_neg,auroc,cohens_d,note,cosine_main_vs_neutral_direction
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,neutral_vocabulary,valence (main),default,40,40,0.9669,2.4671,no emotion words in either class,0.7792
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,main_items,valence (main),suppressed,80,80,0.937,2.0834,surface affect discouraged by the system prompt,0.7792
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,main_items,valence (main),instrument,80,80,0.9567,2.3581,surface affect discouraged by the system prompt,0.7792
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,main_items,valence (main),default,80,80,0.9592,2.4542,reference point for the persona rows,0.7792
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,main_items,valence (from neutral items),default,80,80,0.9414,2.3581,"direction built only from affect-free text, applied to the main set",0.7792

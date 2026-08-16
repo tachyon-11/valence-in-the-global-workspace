@@ -1,0 +1,13 @@
+# Heavy deps for the Colab GPU runtime.
+# Colab already ships torch built for its CUDA driver - do NOT pin/reinstall torch there.
+torch>=2.2
+transformers>=4.44
+accelerate>=0.33
+huggingface_hub>=0.24
+gradio>=4.44
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+pyyaml>=6.0
+# Only needed if you later switch to a 4-bit 8B model:
+# bitsandbytes>=0.43

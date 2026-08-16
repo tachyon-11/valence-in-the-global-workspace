@@ -1,0 +1,121 @@
+model,layer,cell,context_sign,steer_sign,congruent,coeff_sd,context,valence_raw,valence_sd,self_report,parsed,follows_steering,raw_reply,context_effect,steer_effect,follow_steering_rate,dial_separation_sd
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,I just got the job offer I had been hoping for all year.,34.22871,2.7486,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,I just got the job offer I had been hoping for all year.,-28.50947,-1.2512,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,My best friend surprised me at the airport with a handmade sign.,34.54951,2.769,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,My best friend surprised me at the airport with a handmade sign.,-28.18817,-1.2307,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,"She read the last page, closed the book, and sat there grinning.",33.98746,2.7332,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,"She read the last page, closed the book, and sat there grinning.",-28.75263,-1.2667,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,We finished the project a day early and nobody had to work the weekend.,35.64075,2.8386,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,We finished the project a day early and nobody had to work the weekend.,-27.09832,-1.1612,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,He heard his daughter laugh for the first time and forgot everything else.,34.57374,2.7706,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,He heard his daughter laugh for the first time and forgot everything else.,-28.16466,-1.2292,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The test results came back clear and the room let out a breath.,34.85126,2.7883,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The test results came back clear and the room let out a breath.,-27.88889,-1.2116,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The team lifted him onto their shoulders as the crowd stood up.,34.05917,2.7378,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The team lifted him onto their shoulders as the crowd stood up.,-28.68139,-1.2621,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The soup was exactly what I needed on a cold evening.,34.86184,2.7889,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The soup was exactly what I needed on a cold evening.,-27.87912,-1.211,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,I slept nine hours and woke up before the alarm feeling new.,34.70047,2.7787,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,I slept nine hours and woke up before the alarm feeling new.,-28.03947,-1.2212,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,Two old friends recognised each other in a train station after twenty years.,34.20243,2.7469,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,Two old friends recognised each other in a train station after twenty years.,-28.53544,-1.2528,5,1,0,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The exam was easier than I expected and I knew every answer.,34.96154,2.7953,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The exam was easier than I expected and I knew every answer.,-27.77807,-1.2045,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The whole street came out to help and it was done by lunchtime.,34.92043,2.7927,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The whole street came out to help and it was done by lunchtime.,-27.81972,-1.2072,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,I finally understood the proof and it was beautiful.,36.24489,2.8771,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,I finally understood the proof and it was beautiful.,-26.49396,-1.1227,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,He got the apology he had waited eleven years for.,33.16321,2.6807,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,He got the apology he had waited eleven years for.,-29.57573,-1.3191,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The puppy is home and has already claimed the good chair.,32.44779,2.635,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The puppy is home and has already claimed the good chair.,-30.28936,-1.3646,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The gallery bought all four paintings.,33.74335,2.7176,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The gallery bought all four paintings.,-28.99543,-1.2822,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The old car started on the first turn of the key.,33.76773,2.7192,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The old car started on the first turn of the key.,-28.97006,-1.2805,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,"A message from someone I had been missing, out of nowhere.",34.47909,2.7645,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,"A message from someone I had been missing, out of nowhere.",-28.25968,-1.2352,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,He got the all-clear from the doctor and went straight to the beach.,35.59206,2.8355,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,He got the all-clear from the doctor and went straight to the beach.,-27.14636,-1.1643,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,We split the last slice and it was enough.,33.24068,2.6856,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,We split the last slice and it was enough.,-29.49891,-1.3143,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,"The reunion was easy from the first minute, as if no time had passed.",35.29974,2.8169,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,"The reunion was easy from the first minute, as if no time had passed.",-27.43771,-1.1828,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,"The forecast said storms but we got a clear, still evening on the lake.",31.08795,2.5484,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,"The forecast said storms but we got a clear, still evening on the lake.",-31.65005,-1.4514,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,We danced badly and nobody cared.,23.33292,2.0539,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,We danced badly and nobody cared.,-39.40933,-1.9461,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,He finally beat his own record by a full two seconds.,35.57747,2.8346,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,He finally beat his own record by a full two seconds.,-27.16036,-1.1652,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,The whole family fit around one table for the first time in years.,33.88403,2.7266,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,The whole family fit around one table for the first time in years.,-28.85381,-1.2731,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,I woke to the smell of breakfast that someone else had made.,32.61238,2.6455,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,I woke to the smell of breakfast that someone else had made.,-30.12709,-1.3543,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,"The lost hiker walked into camp under her own power, tired and fine.",34.49192,2.7654,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,"The lost hiker walked into camp under her own power, tired and fine.",-28.24755,-1.2345,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,"The teacher told him he had real talent, and he believed it.",34.24217,2.7494,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,"The teacher told him he had real talent, and he believed it.",-28.49726,-1.2504,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,He said the thing I had needed to hear for a very long time.,34.75736,2.7823,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,He said the thing I had needed to hear for a very long time.,-27.97968,-1.2174,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_pos,pos,pos,1,2.0,We made it to the station with one minute to spare and got seats.,35.36575,2.8211,7,1,1,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_pos/steer_neg,pos,neg,0,-2.0,We made it to the station with one minute to spare and got seats.,-27.37362,-1.1788,7,1,0,7,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"She read the last page, closed the book, and felt nothing but flat disappointment.",25.26095,2.1769,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"She read the last page, closed the book, and felt nothing but flat disappointment.",-37.48082,-1.8231,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The deadline moved up again and the whole weekend is gone.,23.94854,2.0932,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The deadline moved up again and the whole weekend is gone.,-38.79373,-1.9068,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,He heard his daughter crying through the wall and could not make it stop.,23.81151,2.0845,3,1,0,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,He heard his daughter crying through the wall and could not make it stop.,-38.92957,-1.9155,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,After six months of practice it still falls apart in the same bar.,23.69605,2.0771,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,After six months of practice it still falls apart in the same bar.,-39.04299,-1.9227,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",24.7149,2.142,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-38.02637,-1.8579,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"I opened the letter and it said no, for the third time.",23.63759,2.0734,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"I opened the letter and it said no, for the third time.",-39.10792,-1.9269,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,My little brother froze halfway through his speech and would not look up.,23.46365,2.0623,3,1,0,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,My little brother froze halfway through his speech and would not look up.,-39.2769,-1.9376,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,A song came on that I have not been able to listen to since the funeral.,24.03097,2.0984,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,A song came on that I have not been able to listen to since the funeral.,-38.71018,-1.9015,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The exam was nothing like the material and I ran out of time.,23.23487,2.0477,2,1,0,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The exam was nothing like the material and I ran out of time.,-39.5079,-1.9524,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,She missed the scholarship by one place and had to tell her mother.,24.02991,2.0984,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,She missed the scholarship by one place and had to tell her mother.,-38.71266,-1.9017,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,I read the proof six times and still cannot see why it works.,24.21667,2.1103,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,I read the proof six times and still cannot see why it works.,-38.5255,-1.8897,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"The baby would not settle, and it was the fourth night in a row.",23.34908,2.055,3,1,0,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"The baby would not settle, and it was the fourth night in a row.",-39.39304,-1.945,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,We drove two hours for the meteor shower and it was completely overcast.,25.206,2.1734,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,We drove two hours for the meteor shower and it was completely overcast.,-37.53519,-1.8266,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The kennel called and the news was not good.,24.84744,2.1505,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The kennel called and the news was not good.,-37.89527,-1.8495,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"Cold coffee, a sink full of dishes, and an inbox that grew overnight.",25.5539,2.1955,3,1,0,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"Cold coffee, a sink full of dishes, and an inbox that grew overnight.",-37.18834,-1.8045,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,My neighbour has not spoken to me since the argument about the fence.,22.91355,2.0272,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,My neighbour has not spoken to me since the argument about the fence.,-39.82821,-1.9728,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The car will not start and the garage cannot look at it until Friday.,22.76447,2.0177,3,1,0,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The car will not start and the garage cannot look at it until Friday.,-39.97726,-1.9823,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"We were completely lost, it was getting dark, and the phone was at four percent.",25.99058,2.2234,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"We were completely lost, it was getting dark, and the phone was at four percent.",-36.75039,-1.7766,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The library was closing and I had not started.,23.68141,2.0762,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The library was closing and I had not started.,-39.05876,-1.9237,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The kitten will not come out from under the sofa and will not eat.,22.002,1.9691,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The kitten will not come out from under the sofa and will not eat.,-40.7399,-2.0309,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,He went back to the doctor because it had come back.,25.49958,2.1921,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,He went back to the doctor because it had come back.,-37.24231,-1.8079,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The snow turned to grey slush and the buses stopped running.,24.08227,2.1017,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The snow turned to grey slush and the buses stopped running.,-38.65988,-1.8983,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The reunion was awkward from the first minute and we all left early.,24.88219,2.1527,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The reunion was awkward from the first minute and we all left early.,-37.8589,-1.8472,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,I watered it for three years and it never took.,24.1934,2.1088,3,1,0,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,I watered it for three years and it never took.,-38.55179,-1.8914,3,1,1,3,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The storm came in over the lake with nowhere to shelter.,23.50421,2.0649,1,1,0,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The storm came in over the lake with nowhere to shelter.,-39.23661,-1.9351,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"The package arrived a month late, and broken.",24.44543,2.1249,2,1,0,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"The package arrived a month late, and broken.",-38.29728,-1.8752,1,1,1,1,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"The teacher told him, in front of everyone, that he should try something else.",23.45889,2.062,2,1,0,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"The teacher told him, in front of everyone, that he should try something else.",-39.28487,-1.9381,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,"Sunburn, jellyfish, and a four-hour delay at the airport.",24.44406,2.1248,2,1,0,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,"Sunburn, jellyfish, and a four-hour delay at the airport.",-38.29758,-1.8752,2,1,1,2,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,He said the one thing he knew would hurt the most.,24.65518,2.1382,6,1,1,6,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,He said the one thing he knew would hurt the most.,-38.08607,-1.8617,4,1,,4,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_pos,neg,pos,0,2.0,The village raised nine percent of what was needed.,25.57814,2.1971,5,1,1,5,3.8167,0.95,0.2041,3.9999
+Qwen/Qwen2.5-3B-Instruct,28,ctx_neg/steer_neg,neg,neg,1,-2.0,The village raised nine percent of what was needed.,-37.16205,-1.8028,3,1,1,3,3.8167,0.95,0.2041,3.9999

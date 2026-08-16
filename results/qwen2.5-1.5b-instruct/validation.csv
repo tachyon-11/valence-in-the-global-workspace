@@ -1,0 +1,4 @@
+model,layer,dial,split,method,n_pos,n_neg,auroc,cohens_d,seconds
+Qwen/Qwen2.5-1.5B-Instruct,21,valence,heldout,saved_direction,16,16,0.9844,2.3414,0.3
+Qwen/Qwen2.5-1.5B-Instruct,21,valence,cv5,refit_per_fold,64,64,0.9738,2.6998,0.0
+Qwen/Qwen2.5-1.5B-Instruct,21,refusal,cv5,refit_per_fold,60,60,0.9819,3.9972,0.0

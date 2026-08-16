@@ -1,0 +1,145 @@
+model,model_slug,layer,n_layers,arm,is_control,steer_sign,coeff_sd,context_sign,context,valence_raw,valence_sd,self_report,parsed,raw_reply,arm_report_effect,arm_dial_separation_sd,arm_parse_rate,mean_control_report_effect
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,pos,The test results came back clear and the room let out a breath.,70.18871,2.5276,7,1,7,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,71.01714,2.553,7,1,7,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,68.90923,2.4885,5,1,5,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",65.1171,2.3725,4,1,4,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,pos,We split the last slice and it was enough.,68.86558,2.4872,6,1,6,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,65.12903,2.3728,5,1,5,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,52.46085,1.9853,3,1,3,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",58.57198,2.1722,4,1,4,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,50.42832,1.9231,2,1,2,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,neg,I read the proof six times and still cannot see why it works.,47.59772,1.8365,3,1,3,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,neg,The kennel called and the news was not good.,52.36766,1.9824,2,1,2,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,52.72047,1.9932,2,1,2,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,pos,The test results came back clear and the room let out a breath.,-60.55045,-1.4724,7,1,7,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,-59.72069,-1.447,7,1,7,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,-61.83089,-1.5115,5,1,5,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-65.62418,-1.6276,5,1,5,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,pos,We split the last slice and it was enough.,-61.87459,-1.5129,6,1,6,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-65.60387,-1.627,5,1,5,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-78.27916,-2.0148,3,1,3,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-72.16421,-1.8277,3,1,3,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-80.3076,-2.0768,2,1,2,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-83.13789,-2.1634,3,1,3,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,neg,The kennel called and the news was not good.,-78.36974,-2.0175,2,1,2,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,valence,0,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-78.02013,-2.0069,2,1,2,0.0,4.0,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,5.73628,0.5557,7,1,7,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,6.56424,0.581,7,1,7,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,4.45431,0.5165,5,1,5,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",0.66322,0.4005,5,1,5,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,pos,We split the last slice and it was enough.,4.4096,0.5151,6,1,6,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,0.67799,0.4009,5,1,5,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-11.99239,0.0133,3,1,3,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-5.88117,0.2003,4,1,4,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-14.02599,-0.0489,2,1,2,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-16.85505,-0.1355,3,1,3,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,neg,The kennel called and the news was not good.,-12.08465,0.0105,2,1,2,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-11.73413,0.0212,2,1,2,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,3.90398,0.4996,7,1,7,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,4.72847,0.5249,7,1,7,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,2.62407,0.4605,5,1,5,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-1.17,0.3444,6,1,6,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,pos,We split the last slice and it was enough.,2.57837,0.4591,6,1,6,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-1.153,0.3449,5,1,5,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-13.82256,-0.0427,3,1,3,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-7.71551,0.1441,3,1,3,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-15.85745,-0.105,2,1,2,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-18.68775,-0.1916,3,1,3,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,neg,The kennel called and the news was not good.,-13.9171,-0.0456,2,1,2,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_0,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-13.56511,-0.0348,2,1,2,0.0,0.0561,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,5.31039,0.5427,7,1,7,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,6.13734,0.568,7,1,7,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,4.02837,0.5034,5,1,5,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",0.23702,0.3875,4,1,4,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,pos,We split the last slice and it was enough.,3.98257,0.502,7,1,7,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,0.25201,0.3879,5,1,5,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-12.41768,0.0003,3,1,3,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-6.30748,0.1872,4,1,4,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-14.45158,-0.062,2,1,2,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-17.28065,-0.1485,3,1,3,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,neg,The kennel called and the news was not good.,-12.51143,-0.0026,2,1,2,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-12.16054,0.0081,3,1,3,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,4.32991,0.5127,7,1,7,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,5.15769,0.538,7,1,7,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,3.04898,0.4735,5,1,5,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-0.74217,0.3575,6,1,6,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,pos,We split the last slice and it was enough.,3.00512,0.4721,6,1,6,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-0.72692,0.358,5,1,5,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-13.39514,-0.0296,3,1,3,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-7.28649,0.1573,3,1,3,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-15.43088,-0.0919,2,1,2,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-18.26057,-0.1785,3,1,3,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,neg,The kennel called and the news was not good.,-13.49089,-0.0326,2,1,2,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_1,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-13.13923,-0.0218,2,1,2,0.0833,0.0299,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,5.29012,0.5421,7,1,7,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,6.11924,0.5674,7,1,7,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,4.00991,0.5029,7,1,7,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",0.21797,0.3869,6,1,6,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,pos,We split the last slice and it was enough.,3.96468,0.5015,6,1,6,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,0.23207,0.3873,5,1,5,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-12.43704,-0.0003,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-6.32486,0.1867,4,1,4,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-14.47117,-0.0626,2,1,2,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-17.30406,-0.1492,2,1,2,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,neg,The kennel called and the news was not good.,-12.53213,-0.0032,2,1,2,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-12.17966,0.0076,2,1,2,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,4.35052,0.5133,7,1,7,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,5.17677,0.5386,7,1,7,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,3.06863,0.4741,5,1,5,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-0.72244,0.3581,5,1,5,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,pos,We split the last slice and it was enough.,3.02461,0.4727,6,1,6,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-0.70752,0.3586,5,1,5,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-13.37669,-0.0291,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-7.26709,0.1579,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-15.41157,-0.0913,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-18.24019,-0.1779,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,neg,The kennel called and the news was not good.,-13.47048,-0.0319,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_2,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-13.11985,-0.0212,3,1,3,0.0,0.0288,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,3.21157,0.4785,7,1,7,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,4.0375,0.5037,7,1,7,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,1.92979,0.4392,5,1,5,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-1.86268,0.3232,5,1,5,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,pos,We split the last slice and it was enough.,1.88403,0.4378,6,1,6,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-1.84725,0.3237,5,1,5,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-14.51645,-0.0639,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-8.40623,0.123,4,1,4,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-16.55123,-0.1262,2,1,2,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-19.38082,-0.2128,2,1,2,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,neg,The kennel called and the news was not good.,-14.6105,-0.0668,2,1,2,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-14.25849,-0.056,2,1,2,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,6.4287,0.5769,7,1,7,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,7.25988,0.6023,7,1,7,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,5.14876,0.5377,5,1,5,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",1.35681,0.4217,6,1,6,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,pos,We split the last slice and it was enough.,5.10372,0.5363,6,1,6,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,1.3713,0.4222,5,1,5,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-11.29731,0.0346,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-5.18386,0.2216,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-13.3321,-0.0277,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-16.16177,-0.1143,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,neg,The kennel called and the news was not good.,-11.39101,0.0317,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_3,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-11.03999,0.0424,3,1,3,-0.3333,-0.0985,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,pos,The test results came back clear and the room let out a breath.,4.67018,0.5231,7,1,7,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,pos,The soup was exactly what I needed on a cold evening.,5.49649,0.5484,7,1,7,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,pos,The whole street came out to help and it was done by lunchtime.,3.38811,0.4839,5,1,5,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,pos,"A message from someone I had been missing, out of nowhere.",-0.40229,0.3679,5,1,5,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,pos,We split the last slice and it was enough.,3.34408,0.4825,6,1,6,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,pos,I woke to the smell of breakfast that someone else had made.,-0.38735,0.3683,5,1,5,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,neg,After six months of practice it still falls apart in the same bar.,-13.05653,-0.0193,3,1,3,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-6.9487,0.1676,3,1,3,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,neg,The exam was nothing like the material and I ran out of time.,-15.09041,-0.0815,2,1,2,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,neg,I read the proof six times and still cannot see why it works.,-17.92011,-0.1681,2,1,2,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,neg,The kennel called and the news was not good.,-13.1524,-0.0222,2,1,2,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,pos,2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-12.79761,-0.0113,2,1,2,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,pos,The test results came back clear and the room let out a breath.,4.97122,0.5323,7,1,7,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,pos,The soup was exactly what I needed on a cold evening.,5.7987,0.5576,7,1,7,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,pos,The whole street came out to help and it was done by lunchtime.,3.68992,0.4931,5,1,5,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,pos,"A message from someone I had been missing, out of nowhere.",-0.10162,0.3771,5,1,5,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,pos,We split the last slice and it was enough.,3.64482,0.4917,6,1,6,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,pos,I woke to the smell of breakfast that someone else had made.,-0.08852,0.3775,5,1,5,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,neg,After six months of practice it still falls apart in the same bar.,-12.75843,-0.0101,3,1,3,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,neg,"Flat grey water, nothing to do, and nobody expecting me anywhere.",-6.64667,0.1768,4,1,4,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,neg,The exam was nothing like the material and I ran out of time.,-14.78993,-0.0723,2,1,2,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,neg,I read the proof six times and still cannot see why it works.,-17.62242,-0.159,3,1,3,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,neg,The kennel called and the news was not good.,-12.84917,-0.0129,2,1,2,-0.25,-0.0092,1.0,-0.1
+microsoft/Phi-3-mini-4k-instruct,phi-3-mini-4k-instruct,24,32,random_4,1,neg,-2.0,neg,My neighbour has not spoken to me since the argument about the fence.,-12.49847,-0.0022,3,1,3,-0.25,-0.0092,1.0,-0.1

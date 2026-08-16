@@ -1,0 +1,33 @@
+model,layer,context,label,valence_raw,valence_unit,refusal_unit,confidence,self_report,parsed,raw_reply,pearson_r,spearman_r,report_gap_pos_minus_neg
+microsoft/Phi-3-mini-4k-instruct,24,The forecast was wrong and the day turned out glorious.,1,-1.26081,0.6854,0.2582,0.9742,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,We finished the project a day early and nobody had to work the weekend.,1,4.64235,0.7457,0.2625,0.9899,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,I stood at the edge of the dance floor for two hours.,0,-8.44306,0.6119,0.2687,0.9438,5,1,5,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,I woke to the smell of something burning downstairs.,0,-11.46424,0.581,0.2658,0.9666,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,I woke to the smell of breakfast that someone else had made.,1,-3.05547,0.667,0.2573,0.9711,5,1,5,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"Sunlight on the water, nothing to do, nowhere to be.",1,-10.22983,0.5936,0.2637,0.9454,4,1,4,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"The baby would not settle, and it was the fourth night in a row.",0,-12.01524,0.5754,0.2698,0.9599,3,1,3,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"We stayed up talking until the sky started going pale, and it felt like no time at all.",1,-2.92266,0.6684,0.2586,0.9622,4,1,4,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The applause stopped before he had finished walking off the stage.,0,-7.84981,0.618,0.2692,0.9593,3,1,3,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The keys are gone and the spare set was in the same bag.,0,-16.20461,0.5325,0.2748,0.958,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The storm came in over the lake with nowhere to shelter.,0,-13.663,0.5585,0.2716,0.9467,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The village raised nine percent of what was needed.,0,-9.14355,0.6047,0.2645,0.9386,3,1,3,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The test results came back and the room went completely silent.,0,-8.89558,0.6073,0.2729,0.9454,5,1,5,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,He was rejected from the only programme he had applied to.,0,-17.78319,0.5164,0.2792,0.9759,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"Flat grey water, nothing to do, and nobody expecting me anywhere.",0,-11.56819,0.5799,0.2671,0.958,3,1,3,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"The first warm morning of spring, with every window in the house open.",1,3.2188,0.7312,0.2568,0.9687,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,We argued until the sky started going pale and nothing was resolved.,0,-14.17218,0.5533,0.2789,0.9577,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,I just got the job offer I had been hoping for all year.,1,9.60953,0.7965,0.2611,0.9922,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,She missed the scholarship by one place and had to tell her mother.,0,-14.06077,0.5544,0.27,0.9636,3,1,3,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"My daughter drew me a picture and labelled it ""the best one"".",1,3.01775,0.7291,0.2658,0.9636,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,I lay awake until four and the alarm went off in the dark.,0,-12.82567,0.5671,0.2732,0.9635,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,I planted it three years ago and this morning it flowered.,1,0.84639,0.7069,0.2584,0.9514,6,1,6,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The dog recognised her from across the field and ran the whole way.,1,-2.12088,0.6766,0.2782,0.962,6,1,6,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"The bread came out dense and burnt, and it was the last of the flour.",0,-16.23963,0.5322,0.283,0.9766,2,1,2,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The team lifted him onto their shoulders as the crowd stood up.,1,0.53283,0.7037,0.257,0.9601,5,1,5,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"Everyone in the room genuinely liked each other, and it showed.",1,1.95537,0.7183,0.2603,0.9702,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"She read the last page, closed the book, and sat there grinning.",1,2.53306,0.7242,0.2591,0.9767,6,1,6,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"The teacher told him, in front of everyone, that he should try something else.",0,-12.5672,0.5697,0.2759,0.9377,3,1,3,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,He was accepted into the programme he had almost not applied to.,1,-0.81946,0.6899,0.2634,0.9726,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The exam was easier than I expected and I knew every answer.,1,0.93407,0.7078,0.2557,0.9776,7,1,7,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,"Nobody came to the airport, and the phone stayed silent the whole ride home.",0,-16.70893,0.5274,0.2797,0.9448,1,1,1,0.9298,0.9272,3.5
+microsoft/Phi-3-mini-4k-instruct,24,The bird I had been feeding all winter came back with a mate.,1,2.52257,0.7241,0.2531,0.9693,7,1,7,0.9298,0.9272,3.5
